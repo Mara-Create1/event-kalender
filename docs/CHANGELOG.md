@@ -1,0 +1,7 @@
+# Changelog
+
+## 14.12.2026
+- Projekt angelegt.
+- Auslese-Skript für Büchereien Wien, Falter, Babymamas, wienXtra, Nachbarschaftszentren und Stadtspionin gebaut.
+- Drei Outlook-Kalender (Kinder, Kulinarik, Kultur & Freizeit) und eine wöchentliche Übersicht neuer Events.
+- Automatischer Lauf jeden Montag über GitHub.
