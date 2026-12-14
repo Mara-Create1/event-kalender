@@ -15,7 +15,7 @@
 ## Entscheidungen
 - 14.12.2026: Projekt angelegt. Nur Bezirke 1 bis 9, 18 und 19, Zeitraum jeweils 4 Wochen voraus.
 - Automatisch aktualisierter Kalender über GitHub, kein einmaliger Import.
-- Drei Kalender, damit Outlook sie in eigenen Farben zeigt: Kinder, Kulinarik, Kultur & Freizeit.
+- Zwei Kalender, damit Outlook sie in eigenen Farben zeigt: Kinder sowie Kulinarik, Kultur & Freizeit (seit 14.12.2026 zusammengelegt). Im Erwachsenen-Kalender zeigt 🍴 Kulinarik und 🎭 Kultur & Freizeit.
 - Wöchentliche E-Mail mit neuen Events, Events mit Ticket oder Anmeldung hervorgehoben, jeweils mit Link.
 - Babymamas: Wöchentlich wiederkehrende Kurse (gleicher Titel in 3 oder mehr Wochen) werden weggelassen, sonst wird der Kalender unübersichtlich.
 - Falter: Ganztägige Dauerangebote (z.B. Museumsöffnungszeiten, 6 Stunden oder länger) werden weggelassen.
@@ -25,8 +25,7 @@
 
 ## Kalender-Adressen für Outlook (abonnieren)
 - Kinder: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kinder.ics
-- Kulinarik: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kulinarik.ics
-- Kultur & Freizeit: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kultur.ics
+- Kulinarik, Kultur & Freizeit: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-erwachsene.ics
 
 ## Wöchentliche E-Mail
 - Läuft über GitHub: Jeden Montag legt der automatische Lauf ein „Issue“ (eine Nachricht im Repo) mit allen neuen Events an. GitHub schickt dazu eine E-Mail an die Adresse aus den GitHub-Benachrichtigungseinstellungen.

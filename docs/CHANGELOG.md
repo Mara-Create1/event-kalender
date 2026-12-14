@@ -3,6 +3,7 @@
 ## 14.12.2026
 - Projekt angelegt.
 - Auslese-Skript für Büchereien Wien, Falter, Babymamas, wienXtra, Nachbarschaftszentren und Stadtspionin gebaut.
-- Drei Outlook-Kalender (Kinder, Kulinarik, Kultur & Freizeit) und eine wöchentliche Übersicht neuer Events.
+- Outlook-Kalender (Kinder sowie Kulinarik, Kultur & Freizeit) und eine wöchentliche Übersicht neuer Events.
 - Automatischer Lauf jeden Montag über GitHub.
 - Komplett-Übersicht per Knopf in GitHub, erste Übersicht verschickt. Kalender laufen über GitHub Pages.
+- Kulinarik und Kultur & Freizeit in einen gemeinsamen Kalender zusammengelegt (`kalender-erwachsene.ics`).

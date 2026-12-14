@@ -23,11 +23,13 @@ TAGE_VORAUS = 28
 TAGE_BEHALTEN = 14  # vergangene Events so lange im Kalender lassen
 WIEN = ZoneInfo("Europe/Vienna")
 
+KATEGORIEN = ["Kinder", "Kulinarik", "Kultur"]
 KALENDER = {
-    "Kinder": ("kalender-kinder.ics", "Events Kinder"),
-    "Kulinarik": ("kalender-kulinarik.ics", "Events Kulinarik"),
-    "Kultur": ("kalender-kultur.ics", "Events Kultur & Freizeit"),
+    "kalender-kinder.ics": ("Events Kinder", ["Kinder"]),
+    "kalender-erwachsene.ics": ("Events Kulinarik, Kultur & Freizeit", ["Kulinarik", "Kultur"]),
 }
+# Im gemeinsamen Erwachsenen-Kalender zeigt ein Zeichen vor dem Titel die Art
+TITEL_ZEICHEN = {"Kulinarik": "🍴 ", "Kultur": "🎭 "}
 
 BASIS = Path(__file__).resolve().parent.parent
 ERGEBNISSE = BASIS / "ergebnisse"
@@ -456,7 +458,7 @@ def utc(iso_zeit):
 
 def vevent(e):
     jetzt = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    titel = ("🎟 " if "nötig" in e["ticket"] else "") + e["titel"]
+    titel = TITEL_ZEICHEN.get(e["kategorie"], "") + ("🎟 " if "nötig" in e["ticket"] else "") + e["titel"]
     beschreibung = [e["beschreibung"]] if e["beschreibung"] else []
     if e["ticket"]:
         beschreibung.append(f"Tickets/Anmeldung: {e['ticket']}" + (f" – {e['ticket_link']}" if e["ticket_link"] else ""))
@@ -482,14 +484,14 @@ def vevent(e):
 
 
 def kalender_schreiben(events):
-    for kategorie, (datei, name) in KALENDER.items():
+    for datei, (name, kategorien) in KALENDER.items():
         zeilen = [
             "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Event Kalender//DE", "CALSCALE:GREGORIAN",
             "METHOD:PUBLISH", f"X-WR-CALNAME:{name}", "X-WR-TIMEZONE:Europe/Vienna",
             "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H",
         ]
         for e in sorted(events.values(), key=lambda x: x["start"]):
-            if e["kategorie"] == kategorie:
+            if e["kategorie"] in kategorien:
                 zeilen += vevent(e)
         zeilen.append("END:VCALENDAR")
         (ERGEBNISSE / datei).write_text("\r\n".join(falten(z) for z in zeilen) + "\r\n", encoding="utf-8", newline="")
@@ -519,7 +521,7 @@ def uebersicht_schreiben(neue):
         for e in mit_ticket:
             teile.append(f"| {datum_lesbar(e)} | [{md(e['titel'])}]({e['link']}) | {md(e['ort'])} | {e['kategorie']} | [{md(e['ticket'])}]({e['ticket_link'] or e['link']}) |")
         teile.append("")
-    for kategorie in KALENDER:
+    for kategorie in KATEGORIEN:
         liste = [e for e in neue if e["kategorie"] == kategorie and e not in mit_ticket]
         if not liste:
             continue
