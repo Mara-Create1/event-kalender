@@ -13,7 +13,7 @@
 | Gabel & Glas | https://www.gabelundglas.com/ausgaben | Kulinarik (noch offen, siehe unten) |
 
 ## Entscheidungen
-- 14.12.2026: Projekt angelegt. Nur Bezirke 1 bis 9, 18 und 19.
+- 14.12.2026: Projekt angelegt. Nur Bezirke 1 bis 9, 18 und 19, Zeitraum jeweils 4 Wochen voraus.
 - Automatisch aktualisierter Kalender über GitHub, kein einmaliger Import.
 - Drei Kalender, damit Outlook sie in eigenen Farben zeigt: Kinder, Kulinarik, Kultur & Freizeit.
 - Wöchentliche E-Mail mit neuen Events, Events mit Ticket oder Anmeldung hervorgehoben, jeweils mit Link.
@@ -22,3 +22,13 @@
 
 ## Offen
 - Gabel & Glas zeigt ganze Ausgaben nur angemeldeten Lesern. Wie die Termine von dort reinkommen, ist noch zu klären.
+
+## Kalender-Adressen für Outlook (abonnieren)
+- Kinder: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kinder.ics
+- Kulinarik: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kulinarik.ics
+- Kultur & Freizeit: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kultur.ics
+
+## Wöchentliche E-Mail
+- Läuft über GitHub: Jeden Montag legt der automatische Lauf ein „Issue“ (eine Nachricht im Repo) mit allen neuen Events an. GitHub schickt dazu eine E-Mail an die Adresse aus den GitHub-Benachrichtigungseinstellungen.
+- Komplett-Übersicht auf Knopfdruck: GitHub → Repo event-kalender → Actions → „Kalender aktualisieren“ → „Run workflow“ → Häkchen bei „Übersicht mit ALLEN kommenden Events“.
+- Events mit 🎟 im Titel brauchen Ticket oder Anmeldung.
