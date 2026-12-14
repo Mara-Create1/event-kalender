@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 5 * * 1" # jeden Montag um 6 Uhr Wiener Zeit (Winterzeit)
   workflow_dispatch:
+    inputs:
+      alle_als_neu:
+        description: "Übersicht mit ALLEN kommenden Events schicken"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +31,8 @@ jobs:
 
       - name: Events sammeln
         run: python scripts/kalender.py
+        env:
+          ALLE_ALS_NEU: ${{ inputs.alle_als_neu }}
 
       - name: Neuen Stand sichern
         run: |

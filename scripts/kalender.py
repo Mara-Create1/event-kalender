@@ -3,6 +3,7 @@
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -558,6 +559,8 @@ def main():
 
     grenze = (datetime.now() - timedelta(days=TAGE_BEHALTEN)).isoformat()
     stand = {k: v for k, v in stand.items() if v["start"] >= grenze}
+    if os.environ.get("ALLE_ALS_NEU") == "true":  # Komplett-Übersicht auf Wunsch
+        neue = [v for v in stand.values() if v["start"][:10] >= date.today().isoformat()]
 
     STAND.write_text(json.dumps(stand, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     kalender_schreiben(stand)
