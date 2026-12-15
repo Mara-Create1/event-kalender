@@ -7,3 +7,6 @@
 - Automatischer Lauf jeden Montag über GitHub.
 - Komplett-Übersicht per Knopf in GitHub, erste Übersicht verschickt. Kalender laufen über GitHub Pages.
 - Kulinarik und Kultur & Freizeit in einen gemeinsamen Kalender zusammengelegt (`kalender-erwachsene.ics`).
+
+## 15.12.2026
+- Neue Quelle Stadt Wien: 96 Termine für den Kalender Kulinarik, Kultur & Freizeit.

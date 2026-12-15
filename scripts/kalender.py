@@ -429,7 +429,103 @@ def stadtspionin():
     )]
 
 
-QUELLEN = [buechereien, falter, babymamas, wienxtra, nachbarschaftszentren, stadtspionin]
+# Stadt Wien: Arten laut Veranstaltungsdatenbank
+STADTWIEN_OHNE = {
+    "Für Kinder", "Kinder", "Familien", "Fachveranstaltung", "Ferien", "6 bis 10 Jahre", "10 bis 14 Jahre",
+    "14 bis 18 Jahre", "Online",
+}
+STADTWIEN_KULINARIK = {"Kulinarik", "Lebensmittelmarkt"}
+STADTWIEN_KULTUR = {
+    "Musik", "Bühne", "Ausstellung", "Literatur", "Film", "Fest", "Festival", "Markt", "Kunstmarkt", "Flohmarkt",
+    "Führung", "Kreativ", "Clubkultur", "Ball", "Tanz", "Spaziergang", "Kultur",
+}
+VIELE_TERMINE = 6  # ab so vielen Terminen im Zeitraum nur ein Eintrag "läuft bis …"
+
+
+def stadtwien():
+    """Veranstaltungen der Stadt Wien, Lizenz CC BY 4.0."""
+    events = []
+    for eintrag in holen("https://www.wien.gv.at/veranstaltungen.json").json()["features"]:
+        url = eintrag["properties"]["url"]
+        try:
+            s = suppe(url)
+        except requests.RequestException as fehler:
+            print(f"  Übersprungen: {url} ({fehler})", file=sys.stderr)
+            continue
+        time.sleep(0.2)
+        d = next((x for x in map(json_lesen, s.find_all("script", type="application/ld+json")) if x.get("@type") == "Event"), None)
+        if d:
+            events += stadtwien_event(d, url)
+    return events
+
+
+def json_lesen(el):
+    try:
+        daten = json.loads(el.string or "")
+    except ValueError:
+        return {}
+    return daten if isinstance(daten, dict) else {}
+
+
+def stadtwien_event(d, url):
+    arten = {re.sub(r"\s*\[.*", "", p["name"]) for p in d.get("additionalProperty", [])}
+    if arten & STADTWIEN_OHNE:
+        return []
+    kategorie = "Kulinarik" if arten & STADTWIEN_KULINARIK else "Kultur" if arten & STADTWIEN_KULTUR else ""
+    adresse = next((a for a in d.get("addresses", []) if a.get("postalCode") in PLZ), None)
+    if not kategorie or not adresse:
+        return []
+
+    termine, ende_gesamt = [], None
+    for t in d.get("subEvent") or [d]:
+        if not t.get("startDate"):
+            continue
+        von = datetime.fromisoformat(t["startDate"]).replace(tzinfo=None)
+        bis = datetime.fromisoformat(t["endDate"]).replace(tzinfo=None) if t.get("endDate") else None
+        if bis and bis - von > timedelta(hours=24):  # läuft durchgehend, z.B. eine Ausstellung
+            tag = max(von.date(), date.today())
+            if im_zeitraum(tag) and bis.date() >= tag:
+                termine.append((datetime.combine(tag, datetime.min.time()), None))
+                ende_gesamt = bis.date()
+        elif im_zeitraum(von.date()):
+            termine.append((von, bis if bis and bis > von else None))
+    if not termine:
+        return []
+    termine.sort(key=lambda t: t[0])
+    if len(termine) >= VIELE_TERMINE:
+        alle = [datetime.fromisoformat(t["startDate"]).date() for t in d["subEvent"] if t.get("startDate")]
+        ende_gesamt = max(alle)
+        termine = [(datetime.combine(termine[0][0].date(), datetime.min.time()), None)]
+
+    titel = html.unescape(d["name"]).strip()
+    if ende_gesamt and ende_gesamt > termine[0][0].date():
+        titel += f" (läuft bis {ende_gesamt.day}.{ende_gesamt.month}.)"
+    preise = sorted({a["price"] for a in d.get("offers", []) if a.get("price")})
+    ticket = ""
+    if d.get("isAccessibleForFree"):
+        ticket = "Gratis"
+    elif preise:
+        ticket = f"Ticket nötig (ab {preise[0]:g} €)".replace(".", ",")
+    web = (d.get("organizer") or {}).get("url") or ""
+    ort = ", ".join(x.strip() for x in (adresse.get("name"), adresse.get("street"), f"{adresse['postalCode']} Wien") if x and x.strip())
+    kennung = url.rstrip("/").rsplit("/", 1)[-1]
+    return [Event(
+        quelle="Stadt Wien",
+        titel=titel,
+        start=von.isoformat() if bis else (von.date().isoformat() if ende_gesamt else von.isoformat()),
+        ende=bis.isoformat() if bis else "",
+        ganztags=bool(ende_gesamt),
+        ort=ort,
+        beschreibung=html.unescape(d.get("description") or "") + "\n(Daten: Stadt Wien, CC BY 4.0)",
+        link=url,
+        ticket=ticket,
+        ticket_link=web if preise and web.startswith("http") else "",
+        kategorie=kategorie,
+        uid=f"stadtwien-{kennung}" + ("" if ende_gesamt else f"-{von:%Y%m%d%H%M}") + "@event-kalender",
+    ) for von, bis in termine]
+
+
+QUELLEN = [buechereien, falter, babymamas, wienxtra, nachbarschaftszentren, stadtspionin, stadtwien]
 
 
 # ---------- Kalender schreiben ----------

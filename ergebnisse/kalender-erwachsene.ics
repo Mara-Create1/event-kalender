@@ -7,4 +7,1519 @@ X-WR-CALNAME:Events Kulinarik, Kultur & Freizeit
 X-WR-TIMEZONE:Europe/Vienna
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:stadtwien-a-mensch-is-a-mensch-austellung@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🎭 Ausstellung "A Mensch is a Mensch" (läuft bis 25.12.)
+LOCATION:Amtshaus Margareten\, Schönbrunner Straße 54\, 1050 Wien
+DESCRIPTION:Die Ausstellung „A mensch is a mensch“ von Daniela Luschin 
+ ist von 16. November 2026 bis Ende Dezember im Amtshaus Margareten\, Schö
+ nbrunner Straße 54 zu sehen. Eintritt frei.\n(Daten: Stadt Wien\, CC BY 4
+ .0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv
+ .at/veranstaltungen/a-mensch-is-a-mensch-austellung
+URL:https://www.wien.gv.at/veranstaltungen/a-mensch-is-a-mensch-austellung
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-advent-im-francis@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🎭 Advent im francis (läuft bis 23.12.)
+LOCATION:francis im Althan Quartier\, Plaza (2. OG)\, Julius-Tandler-Platz 
+ 3\, 1090 Wien
+DESCRIPTION:Auf der Plaza im geschützten Innenhof stehen stimmungsvolle H
+ ütten\, aus denen es warm herausduftet und auch das eine oder andere Weih
+ nachtsgeschenk ins Auge sticht.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/
+ Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstal
+ tungen/advent-im-francis
+URL:https://www.wien.gv.at/veranstaltungen/advent-im-francis
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ausstellung-white-xmas@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🎭 Ausstellung "WHITE XMAS" (läuft bis 22.12.)
+LOCATION:Atelier - Galerie Herwig Maria Stark\, Kohlgasse 51\, 1050 Wien
+DESCRIPTION:Unter dem Titel "WHITE X-MAS Part 1" präsentiert sich ein Konz
+ ept\, bei dem sich künstlerische Freiheit ganz ohne starre Vorgaben entfa
+ ltet und Vielfalt in all ihren Facetten gefeiert wird.\n(Daten: Stadt Wien
+ \, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://w
+ ww.wien.gv.at/veranstaltungen/ausstellung-white-xmas
+URL:https://www.wien.gv.at/veranstaltungen/ausstellung-white-xmas
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-list-of-no-return@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🎭 The List of No Return (läuft bis 10.1.)
+LOCATION:KUBUS\, Lerchenfelder Gürtel\, U-Bahn-Bogen 48\, 1080 Wien
+DESCRIPTION:Die Ausstellung der Künstlerin Kerstin Bennier dokumentiert da
+ s weltweite Ausmaß von Femiziden. Die Ausstellung findet von 1. Dezember 
+ 2026 bis 30. Jänner 2027 im KUBUS statt.\n(Daten: Stadt Wien\, CC BY 4.0)
+ \nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/list-of-no-return
+URL:https://www.wien.gv.at/veranstaltungen/list-of-no-return
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-nachhaltigkeit-als-kuenstlerische-praxis@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🎭 Nachhaltigkeit als künstlerische Praxis (läuft bis 20.12.)
+LOCATION:RG10 Gallery\, Rotenlöwengasse 10\, 1090 Wien
+DESCRIPTION:Die Ausstellung ist ab 7. Dezember zu besichtigen. Am 14. Dezem
+ ber werden die Gewinner des Jurypreises präsentiert.\n(Daten: Stadt Wien\
+ , CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://ww
+ w.wien.gv.at/veranstaltungen/nachhaltigkeit-als-kuenstlerische-praxis
+URL:https://www.wien.gv.at/veranstaltungen/nachhaltigkeit-als-kuenstlerisch
+ e-praxis
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-world-art-weihnachtsbasar-202612151100@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T100000Z
+DTEND:20261215T130000Z
+SUMMARY:🎭 World Art Weihnachtsbasar
+LOCATION:FORTUNAGalerie\, Berggasse 21\, 1090 Wien
+DESCRIPTION:Individuelle Geschenke aus aller Welt. ﻿Engerl und Bengerl un
+ d allerlei Kunsthandwerk haben wir von unseren Reisen mitgebracht. Die Mat
+ erialien sind bunt und vielfältig.\n(Daten: Stadt Wien\, CC BY 4.0)\nTick
+ ets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veran
+ staltungen/world-art-weihnachtsbasar
+URL:https://www.wien.gv.at/veranstaltungen/world-art-weihnachtsbasar
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ausstellung-justitia-202612151500@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T140000Z
+DTEND:20261215T190000Z
+SUMMARY:🎭 JUSTITIA! Die Ausstellung
+LOCATION:WUK Projektraum\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Die Ausstellung blickt auf vier Jahre JUSTITIA! zurück. Vier i
+ nstallative Settings und performative Zugänge zu Recht und Gerechtigkeit.
+ \n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stad
+ t Wien – https://www.wien.gv.at/veranstaltungen/ausstellung-justitia
+URL:https://www.wien.gv.at/veranstaltungen/ausstellung-justitia
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-konzert-drifting-textures-mit-karalow-stangl-202612151830@eve
+ nt-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T173000Z
+DTEND:20261215T183000Z
+SUMMARY:🎭 Konzert: "Drifting Textures" mit Karałow & Stangl
+LOCATION:Polnisches Institut Wien\, Am Gestade 7\, 1010 Wien
+DESCRIPTION:Musikalisches Zusammentreffen von Andrzej Karałow\, dem polnis
+ chen Komponisten\, Pianisten und Improvisator\, und Burkhard Stangl\, dem 
+ österreichischen Gitarristen.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/A
+ nmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstalt
+ ungen/konzert-drifting-textures-mit-karalow-stangl
+URL:https://www.wien.gv.at/veranstaltungen/konzert-drifting-textures-mit-ka
+ ralow-stangl
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-filetspitzen-prokopetz-202612151930@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T183000Z
+DTEND:20261215T203000Z
+SUMMARY:🎭 🎟 Joesi Prokopetz - Filetspitzen
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Filetspitzen sind ganz was Gutes\; eine Delikatesse. Vor allem\
+ , wenn sie zart und schmackhaft sind. Kabarettistische Lesung mit Joesi Pr
+ okopetz.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nöti
+ g (ab 39 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltung
+ en/filetspitzen-prokopetz
+URL:https://www.wien.gv.at/veranstaltungen/filetspitzen-prokopetz
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-narren-ist-das-nicht-witzig-sophie-kirsch-202612151930@event-
+ kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T183000Z
+DTEND:20261215T193000Z
+SUMMARY:🎭 Narren - Ist das nicht witzig? Sophie Kirsch
+LOCATION:Theater Nestroyhof Hamakom\, Nestroyplatz 1\, 1020 Wien
+DESCRIPTION:In der theatralen Performance "Narren" widmet sich Sophie Kirsc
+ h im Auftrag des Theater Nestroyhof Hamakom der Macht des Humors.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/ve
+ ranstaltungen/narren-ist-das-nicht-witzig-sophie-kirsch
+URL:https://www.wien.gv.at/veranstaltungen/narren-ist-das-nicht-witzig-soph
+ ie-kirsch
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-once-upon-christmas-202612152000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T190000Z
+DTEND:20261215T210000Z
+SUMMARY:🎭 🎟 Once Upon Christmas - Eine Weihnachtsrevue
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Dean Martin\, Disney und Carrera-Bahn. Es war die Kindheit der 
+ Lords in einem tief verschneiten Winterwunderland. Eine Weihnachtsrevue.\n
+ (Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 31 
+ €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/once-u
+ pon-christmas
+URL:https://www.wien.gv.at/veranstaltungen/once-upon-christmas
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-peekabo-202612152000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T190000Z
+DTEND:20261215T210000Z
+SUMMARY:🎭 Peekaboo
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Vier professionelle Schauspielerinnen begeben sich auf die Büh
+ ne und lassen sich vom Publikum inspirieren um eine einzigartige Theaterpe
+ rformance zu kreieren\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien
+  – https://www.wien.gv.at/veranstaltungen/peekabo
+URL:https://www.wien.gv.at/veranstaltungen/peekabo
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-tanz-im-off-iv-202612152000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261215T190000Z
+DTEND:20261215T210000Z
+SUMMARY:🎭 🎟 Tanz im Off IV
+LOCATION:DAS OFF THEATER\, Kirchengasse 41\, 1070 Wien
+DESCRIPTION:Das immersive Tanzfestival. Das Minifestival TANZ im OFF findet
+  dieses Jahr bereits zum vierten Mal statt.\n(Daten: Stadt Wien\, CC BY 4.
+ 0)\nTickets/Anmeldung: Ticket nötig (ab 25 €)\nQuelle: Stadt Wien – h
+ ttps://www.wien.gv.at/veranstaltungen/tanz-im-off-iv
+URL:https://www.wien.gv.at/veranstaltungen/tanz-im-off-iv
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ausser-kontrolle@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🎭 🎟 Außer Kontrolle (läuft bis 31.12.)
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Die weltberühmte Verwechslungskomödie übersiedelt von London
+  nach Wien.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket n
+ ötig (ab 39 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstal
+ tungen/ausser-kontrolle
+URL:https://www.wien.gv.at/veranstaltungen/ausser-kontrolle
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-world-art-weihnachtsbasar-202612161100@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T100000Z
+DTEND:20261216T130000Z
+SUMMARY:🎭 World Art Weihnachtsbasar
+LOCATION:FORTUNAGalerie\, Berggasse 21\, 1090 Wien
+DESCRIPTION:Individuelle Geschenke aus aller Welt. ﻿Engerl und Bengerl un
+ d allerlei Kunsthandwerk haben wir von unseren Reisen mitgebracht. Die Mat
+ erialien sind bunt und vielfältig.\n(Daten: Stadt Wien\, CC BY 4.0)\nTick
+ ets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veran
+ staltungen/world-art-weihnachtsbasar
+URL:https://www.wien.gv.at/veranstaltungen/world-art-weihnachtsbasar
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-buchpraesentation-sternthal-202612161800@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T170000Z
+DTEND:20261216T180000Z
+SUMMARY:🎭 Barbara Sternthal präsentiert "Wie wir es sehen"
+LOCATION:Kunst VHS\, Lazarettgasse 27\, 1090 Wien
+DESCRIPTION:Barbara Sternthal präsentiert ihr neues Buch "Wie wir es sehen
+  - Österreichische Künstlerinnen 1890-1938" in der Kunst VHS.\n(Daten: S
+ tadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien – 
+ https://www.wien.gv.at/veranstaltungen/buchpraesentation-sternthal
+URL:https://www.wien.gv.at/veranstaltungen/buchpraesentation-sternthal
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ernst-krenek-multitalent-202612161830@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T173000Z
+DTEND:20261216T190000Z
+SUMMARY:🎭 Ernst Krenek Multitalent
+LOCATION:Lesesaal der Wienbibliothek im Rathaus\, Lichtenfelsgasse 2\, 1010
+  Wien
+DESCRIPTION:Ernst Krenek zählt zu den bedeutendsten und facettenreichsten 
+ Komponisten des 20. Jahrhunderts. Er war ein herausragender Musiker\, Denk
+ er\, Literat und Pädagoge.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anme
+ ldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltung
+ en/ernst-krenek-multitalent
+URL:https://www.wien.gv.at/veranstaltungen/ernst-krenek-multitalent
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-weihnachtskonzert-marienoratorium-202612161830@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T173000Z
+DTEND:20261216T183000Z
+SUMMARY:🎭 🎟 Weihnachtskonzert - Marienoratorium
+LOCATION:Arnold Schönberg Center\, Zaunergasse 1-3\, 1030 Wien
+DESCRIPTION:Das Ensemble Wiener Collage gestaltet sein 11. Weihnachtskonzer
+ t als neues Oratorium von 8 Komponist*innen\, das in Schönbergs "Weihnach
+ tsmusik" mündet.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Tic
+ ket nötig (ab 18 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/vera
+ nstaltungen/weihnachtskonzert-marienoratorium
+URL:https://www.wien.gv.at/veranstaltungen/weihnachtskonzert-marienoratoriu
+ m
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-weihnachten-mit-andy-lee-lang-202612161900@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:🎭 🎟 Weihnachten mit Andy Lee Lang
+LOCATION:Kolpinghaus Währing\, Gentzgasse 27\, 1180 Wien
+DESCRIPTION:Seit Jahrzehnten wird Andy Lee Lang ja mit Weihnachten in Verbi
+ ndung gebracht\, gilt er doch als Erfinder von "Rockin' Christmas".\n(Date
+ n: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 15 €)\n
+ Quelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/weihnachten-
+ mit-andy-lee-lang
+URL:https://www.wien.gv.at/veranstaltungen/weihnachten-mit-andy-lee-lang
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-narren-ist-das-nicht-witzig-sophie-kirsch-202612161930@event-
+ kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T183000Z
+DTEND:20261216T193000Z
+SUMMARY:🎭 Narren - Ist das nicht witzig? Sophie Kirsch
+LOCATION:Theater Nestroyhof Hamakom\, Nestroyplatz 1\, 1020 Wien
+DESCRIPTION:In der theatralen Performance "Narren" widmet sich Sophie Kirsc
+ h im Auftrag des Theater Nestroyhof Hamakom der Macht des Humors.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/ve
+ ranstaltungen/narren-ist-das-nicht-witzig-sophie-kirsch
+URL:https://www.wien.gv.at/veranstaltungen/narren-ist-das-nicht-witzig-soph
+ ie-kirsch
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ich-bring-dir-aus-der-unterwelt-langsame-augen-202612162000@e
+ vent-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+SUMMARY:🎭 ich bring dir aus der unterwelt... langsame augen
+LOCATION:DAS DORF\, Obere Viaduktgasse 2\, 1030 Wien
+DESCRIPTION:Lyrik-Abend mit Texten des Dichters Christian Loidl (1957 bis 2
+ 001) zum 25. Todestag. Stimme: Anne Bennent\, Musik: Otto Lechner.\n(Daten
+ : Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien 
+ – https://www.wien.gv.at/veranstaltungen/ich-bring-dir-aus-der-unterwelt
+ -langsame-augen
+URL:https://www.wien.gv.at/veranstaltungen/ich-bring-dir-aus-der-unterwelt-
+ langsame-augen
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-the-gentlegroove-zwischen-schmaeh-und-swing-202612162000@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T190000Z
+DTEND:20261216T200000Z
+SUMMARY:🎭 🎟 The Gentlegroove - Zwischen Schmäh und Swing
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:"The Gentlegroove" verbinden musikalische Finesse mit Leichtigk
+ eit und Charme. Ihr Repertoire reicht von Jazz\, Country und Bossa Nova bi
+ s hin zu Austropop\, eine Mischung\, die überrascht\, berührt und begeis
+ tert.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (
+ ab 31 €) – https://www.theatercenterforum.com/\nQuelle: Stadt Wien –
+  https://www.wien.gv.at/veranstaltungen/the-gentlegroove-zwischen-schmaeh-
+ und-swing
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-weihnachtsgeschichte-wien-edition-202612162000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+SUMMARY:🎭 🎟 Eine Weihnachtsgeschichte - Wien Edition
+LOCATION:Theater-Center Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Die Wanderbühne Amadé bringt Charles Dickens berühmten Weihn
+ achtsklassiker in einer liebevoll adaptierten Wiener Fassung auf die Bühn
+ e.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 
+ 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/wei
+ hnachtsgeschichte-wien-edition
+URL:https://www.wien.gv.at/veranstaltungen/weihnachtsgeschichte-wien-editio
+ n
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-adventkonzert-symphoniker-stephansdom-202612162030@event-kale
+ nder
+DTSTAMP:20261215T083641Z
+DTSTART:20261216T193000Z
+DTEND:20261216T203000Z
+SUMMARY:🎭 🎟 Wiener Advent - Das Adventkonzert im Stephansdom
+LOCATION:Stephansdom\, Stephansplatz 1\, 1010 Wien
+DESCRIPTION:Die Wiener Symphoniker laden zum exklusiven Adventkonzert in de
+ n Wiener Stephansdom: eine musikalische Winterreise durch die europäische
+  Musikgeschichte\, die auf die Zeit der Besinnlichkeit einstimmt.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 40 €)\nQu
+ elle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/adventkonzert-
+ symphoniker-stephansdom
+URL:https://www.wien.gv.at/veranstaltungen/adventkonzert-symphoniker-stepha
+ nsdom
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ausstellung-barbie-ken@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🎭 🎟 Ausstellung "BARBIE und KEN sind HIV-positiv" (läuft bis
+  2.1.)
+LOCATION:Qwien - Verein für queere Kultur und Geschichte\, Ramperstorfferg
+ asse 39\, 1050 Wien
+DESCRIPTION:30 Jahre nach dem Kunstprojekt von Franz Wassermann zeigt Qwien
+  die Objekte erneut und beleuchtet den gesellschaftlichen Umgang mit HIV\,
+  Stigma und Berührungsängsten.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets
+ /Anmeldung: Ticket nötig (ab 8 €)\nQuelle: Stadt Wien – https://www.w
+ ien.gv.at/veranstaltungen/ausstellung-barbie-ken
+URL:https://www.wien.gv.at/veranstaltungen/ausstellung-barbie-ken
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ausstellung-beweise-fuer-die-unzucht@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🎭 🎟 Ausstellung "Beweise für die Unzucht" (läuft bis 2.1.)
+LOCATION:Qwien - Verein für queere Kultur und Geschichte\, Ramperstorfferg
+ asse 39\, 1050 Wien
+DESCRIPTION:Private Briefe\, Fotografien und persönliche Erinnerungsstück
+ e aus historischen Strafakten erzählen von der Verfolgung homosexueller M
+ enschen in Österreich zwischen 1900 und 1971.\n(Daten: Stadt Wien\, CC BY
+  4.0)\nTickets/Anmeldung: Ticket nötig (ab 8 €)\nQuelle: Stadt Wien –
+  https://www.wien.gv.at/veranstaltungen/ausstellung-beweise-fuer-die-unzuc
+ ht
+URL:https://www.wien.gv.at/veranstaltungen/ausstellung-beweise-fuer-die-unz
+ ucht
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-world-art-weihnachtsbasar-202612171100@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T100000Z
+DTEND:20261217T130000Z
+SUMMARY:🎭 World Art Weihnachtsbasar
+LOCATION:FORTUNAGalerie\, Berggasse 21\, 1090 Wien
+DESCRIPTION:Individuelle Geschenke aus aller Welt. ﻿Engerl und Bengerl un
+ d allerlei Kunsthandwerk haben wir von unseren Reisen mitgebracht. Die Mat
+ erialien sind bunt und vielfältig.\n(Daten: Stadt Wien\, CC BY 4.0)\nTick
+ ets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veran
+ staltungen/world-art-weihnachtsbasar
+URL:https://www.wien.gv.at/veranstaltungen/world-art-weihnachtsbasar
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-grand-hotel-schilling-christmasparty-202612171900@event-kalen
+ der
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T180000Z
+DTEND:20261217T220000Z
+SUMMARY:🎭 Grand Hotel Schilling Christmasparty
+LOCATION:Club Lucia\, U-Bahn-Bogen 24-25\, 1080 Wien
+DESCRIPTION:Auch dieses Jahr veranstaltet SKITS AGENCY wieder eine Christma
+ sparty im Club Lucia. ﻿Line-Up: Grand Hotel Schilling\, SACS & The Bruss
+ el Sprouts\, Maxi Nagl.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wi
+ en – https://www.wien.gv.at/veranstaltungen/grand-hotel-schilling-christ
+ masparty
+URL:https://www.wien.gv.at/veranstaltungen/grand-hotel-schilling-christmasp
+ arty
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-tales-from-the-tale-x-mas-special-live-podcast-202612171900@e
+ vent-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T180000Z
+DTEND:20261217T190000Z
+SUMMARY:🎭 Tales from the Tale X-Mas Special LIVE Podcast
+LOCATION:Qwien - Verein für queere Kultur und Geschichte\, Ramperstorfferg
+ asse 39\, 1050 Wien
+DESCRIPTION:Ryta Tale lädt zum X-MAS Special ihres Podcasts TALES FROM THE
+  TALE: Freut euch auf humorvolle Anekdoten\, pikanten Klatsch und den lege
+ ndären Tune of the Week!\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt 
+ Wien – https://www.wien.gv.at/veranstaltungen/tales-from-the-tale-x-mas-
+ special-live-podcast
+URL:https://www.wien.gv.at/veranstaltungen/tales-from-the-tale-x-mas-specia
+ l-live-podcast
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-varukt-inge-gappmaier-stadt-der-koerperlosen-202612171900@eve
+ nt-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T180000Z
+DTEND:20261217T190000Z
+SUMMARY:🎭 🎟 varukt - Inge Gappmaier - Stadt der Körperlosen
+LOCATION:Ljuba-Welitsch-Promenade 20\, 1030 Wien
+DESCRIPTION:Stadt der Köperlosen ist eine Tanzperformance. Auf der Bühne 
+ haben Inge Gappmaier und ihr Team eine abstrakte Stadt geschaffen.\n(Daten
+ : Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 14 €) 
+ – https://brut-wien.at/de\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/varukt-inge-gappmaier-stadt-der-koerperlosen
+URL:https://brut-wien.at/de
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-es-wird-scho-glei-dumpa-202612171930@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T183000Z
+DTEND:20261217T203000Z
+SUMMARY:🎭 🎟 "Es wird scho' glei' dumpa" - Weihnachten rund um Trude M
+ arzik
+LOCATION:Haus Hofmannsthal\, Reisnerstraße 37\, 1030 Wien
+DESCRIPTION:Weihnachten rund um Trude Marzik. Dem Fest des Friedens\, der F
+ reude und der Liebe wird an diesem Abend literarisch und musikalisch der W
+ eg bereitet.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket n
+ ötig (ab 20 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstal
+ tungen/es-wird-scho-glei-dumpa
+URL:https://www.wien.gv.at/veranstaltungen/es-wird-scho-glei-dumpa
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-peter-rom-wanting-machine-2-202612171930@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T183000Z
+DTEND:20261217T203000Z
+SUMMARY:🎭 🎟 Peter Rom - Wanting Machine II
+LOCATION:Theater Nestroyhof Hamakom\, Nestroyplatz 1\, 1020 Wien
+DESCRIPTION:Sämtliche Hits aus Peter Roms "Wanting Machine"-Projekt werden
+  an diesem Abend in der Quartett-Besetzung präsentiert.\n(Daten: Stadt Wi
+ en\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 26 €) – https://
+ www.hamakom.at/kontakt\nQuelle: Stadt Wien – https://www.wien.gv.at/vera
+ nstaltungen/peter-rom-wanting-machine-2
+URL:https://www.hamakom.at/kontakt
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-free-music-forum-porgy-bess-monster-202612172000@event-kalend
+ er
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T190000Z
+DTEND:20261217T220000Z
+SUMMARY:🎭 🎟 free music forum + Porgy & Bess: MONSTER
+LOCATION:Porgy & Bess\, Riemergasse 11\, 1010 Wien
+DESCRIPTION:free music forum + Porgy & Bess präsentieren in Kooperation: I
+ n Memory of Hans Falb (1954 bis 2025) - Co-Gründer und künstlerischer Le
+ iter des Festivals Konfrontationen Nickelsdorf.\n(Daten: Stadt Wien\, CC B
+ Y 4.0)\nTickets/Anmeldung: Ticket nötig (ab 25 €)\nQuelle: Stadt Wien 
+ – https://www.wien.gv.at/veranstaltungen/free-music-forum-porgy-bess-mon
+ ster
+URL:https://www.wien.gv.at/veranstaltungen/free-music-forum-porgy-bess-mons
+ ter
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-the-gentlegroove-zwischen-schmaeh-und-swing-202612172000@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T190000Z
+DTEND:20261217T200000Z
+SUMMARY:🎭 🎟 The Gentlegroove - Zwischen Schmäh und Swing
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:"The Gentlegroove" verbinden musikalische Finesse mit Leichtigk
+ eit und Charme. Ihr Repertoire reicht von Jazz\, Country und Bossa Nova bi
+ s hin zu Austropop\, eine Mischung\, die überrascht\, berührt und begeis
+ tert.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (
+ ab 31 €) – https://www.theatercenterforum.com/\nQuelle: Stadt Wien –
+  https://www.wien.gv.at/veranstaltungen/the-gentlegroove-zwischen-schmaeh-
+ und-swing
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-weihnachtsgeschichte-wien-edition-202612172000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261217T190000Z
+DTEND:20261217T210000Z
+SUMMARY:🎭 🎟 Eine Weihnachtsgeschichte - Wien Edition
+LOCATION:Theater-Center Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Die Wanderbühne Amadé bringt Charles Dickens berühmten Weihn
+ achtsklassiker in einer liebevoll adaptierten Wiener Fassung auf die Bühn
+ e.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 
+ 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/wei
+ hnachtsgeschichte-wien-edition
+URL:https://www.wien.gv.at/veranstaltungen/weihnachtsgeschichte-wien-editio
+ n
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-world-art-weihnachtsbasar-202612181100@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T100000Z
+DTEND:20261218T130000Z
+SUMMARY:🎭 World Art Weihnachtsbasar
+LOCATION:FORTUNAGalerie\, Berggasse 21\, 1090 Wien
+DESCRIPTION:Individuelle Geschenke aus aller Welt. ﻿Engerl und Bengerl un
+ d allerlei Kunsthandwerk haben wir von unseren Reisen mitgebracht. Die Mat
+ erialien sind bunt und vielfältig.\n(Daten: Stadt Wien\, CC BY 4.0)\nTick
+ ets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veran
+ staltungen/world-art-weihnachtsbasar
+URL:https://www.wien.gv.at/veranstaltungen/world-art-weihnachtsbasar
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-weihnachtsparty-albert-tina-winter-edition-202612181800@event
+ -kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T170000Z
+DTEND:20261218T220000Z
+SUMMARY:🍴 Weihnachtsparty ALBERT&TINA WINTER EDITION
+LOCATION:Albertinaplatz 1\, 1010 Wien
+DESCRIPTION:Albertina Winteredition: Das einzigartige Winterevent mit Party
+ -Beats\, köstlichen warmen und kalten Getränken und mit traumhafter vorw
+ eihnachtlicher Stimmung auf Wiens schönster Terrasse\, jeden Freitag nur 
+ für kurze Zeit!\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – 
+ https://www.wien.gv.at/veranstaltungen/weihnachtsparty-albert-tina-winter-
+ edition
+URL:https://www.wien.gv.at/veranstaltungen/weihnachtsparty-albert-tina-wint
+ er-edition
+CATEGORIES:Kulinarik
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-bach-weihnachtsoratorium-202612181900@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T180000Z
+DTEND:20261218T203000Z
+SUMMARY:🎭 Johann Sebastian Bach - Weihnachtsoratorium
+LOCATION:Lutherische Stadtkirche\, Dorotheergasse 18\, 1010 Wien
+DESCRIPTION:Das Originalklangensemble und der Chor LUTHERANA bringen die Te
+ ile I\, II und VI des Weihnachtsoratoriums auf historischen Instrumenten i
+ n den Kirchenraum.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien 
+ – https://www.wien.gv.at/veranstaltungen/bach-weihnachtsoratorium
+URL:https://www.wien.gv.at/veranstaltungen/bach-weihnachtsoratorium
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-our-moon-never-stops-202612181900@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T180000Z
+DTEND:20261218T190000Z
+SUMMARY:🎭 Our Moon Never Stops
+LOCATION:studio brut\, Zieglergasse 25\, 1070 Wien
+DESCRIPTION:"Our Moon Never Stops" ist ein Gruppenstück\, das Hoffnung als
+  körperliche und imaginative Ressource erforscht - als eine Kraft\, die S
+ olidarität und Überleben ermöglicht.\n(Daten: Stadt Wien\, CC BY 4.0)\n
+ Tickets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/v
+ eranstaltungen/our-moon-never-stops
+URL:https://www.wien.gv.at/veranstaltungen/our-moon-never-stops
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-varukt-inge-gappmaier-stadt-der-koerperlosen-202612181900@eve
+ nt-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T180000Z
+DTEND:20261218T190000Z
+SUMMARY:🎭 🎟 varukt - Inge Gappmaier - Stadt der Körperlosen
+LOCATION:Ljuba-Welitsch-Promenade 20\, 1030 Wien
+DESCRIPTION:Stadt der Köperlosen ist eine Tanzperformance. Auf der Bühne 
+ haben Inge Gappmaier und ihr Team eine abstrakte Stadt geschaffen.\n(Daten
+ : Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 14 €) 
+ – https://brut-wien.at/de\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/varukt-inge-gappmaier-stadt-der-koerperlosen
+URL:https://brut-wien.at/de
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-affinita-im-achten-angelus-202612181930@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T183000Z
+DTEND:20261218T201500Z
+SUMMARY:🎭 Affinità im Achten - Angelus
+LOCATION:Albert Hall Wien\, Albertgasse 35\, 1080 Wien
+DESCRIPTION:Das Ensemble Affinità präsentiert unter der Leitung von Elisa
+ beth Baumer auf bewährte Weise alte Musik mit Seltenheitswert.\n(Daten: S
+ tadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/vera
+ nstaltungen/affinita-im-achten-angelus
+URL:https://www.wien.gv.at/veranstaltungen/affinita-im-achten-angelus
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-narren-ist-das-nicht-witzig-sophie-kirsch-202612181930@event-
+ kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T183000Z
+DTEND:20261218T193000Z
+SUMMARY:🎭 Narren - Ist das nicht witzig? Sophie Kirsch
+LOCATION:Theater Nestroyhof Hamakom\, Nestroyplatz 1\, 1020 Wien
+DESCRIPTION:In der theatralen Performance "Narren" widmet sich Sophie Kirsc
+ h im Auftrag des Theater Nestroyhof Hamakom der Macht des Humors.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/ve
+ ranstaltungen/narren-ist-das-nicht-witzig-sophie-kirsch
+URL:https://www.wien.gv.at/veranstaltungen/narren-ist-das-nicht-witzig-soph
+ ie-kirsch
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-weihnachtsgeschichte-wien-edition-202612182000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261218T190000Z
+DTEND:20261218T210000Z
+SUMMARY:🎭 🎟 Eine Weihnachtsgeschichte - Wien Edition
+LOCATION:Theater-Center Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Die Wanderbühne Amadé bringt Charles Dickens berühmten Weihn
+ achtsklassiker in einer liebevoll adaptierten Wiener Fassung auf die Bühn
+ e.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 
+ 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/wei
+ hnachtsgeschichte-wien-edition
+URL:https://www.wien.gv.at/veranstaltungen/weihnachtsgeschichte-wien-editio
+ n
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-adventskonzerte-karmelitermarkt-202612191300@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261219T120000Z
+DTEND:20261219T130000Z
+SUMMARY:🎭 Adventskonzerte am Karmelitermarkt
+LOCATION:Karmelitermarkt 21\, 1020 Wien
+DESCRIPTION:Festliche Adventsmusik am Karmelitermarkt mit der Wiener Kunstk
+ ommission. Der Eintritt ist frei.\n(Daten: Stadt Wien\, CC BY 4.0)\nTicket
+ s/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veranst
+ altungen/adventskonzerte-karmelitermarkt
+URL:https://www.wien.gv.at/veranstaltungen/adventskonzerte-karmelitermarkt
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-adventsingen-villa-wertheimstein-202612191900@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261219T180000Z
+DTEND:20261219T190000Z
+SUMMARY:🎭 Adventsingen in der Villa Wertheimstein
+LOCATION:Villa Wertheimstein (Döblinger Bezirksmuseum)\, Döblinger Haupts
+ traße 96\, 1190 Wien
+DESCRIPTION:Die Chorvereinigung Jung-Wien lädt im Rahmen des Adventmarkts 
+ in der Villa Wertheimstein zu einer musikalischen Einstimmung auf Weihnach
+ ten ein.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuel
+ le: Stadt Wien – https://www.wien.gv.at/veranstaltungen/adventsingen-vil
+ la-wertheimstein
+URL:https://www.wien.gv.at/veranstaltungen/adventsingen-villa-wertheimstein
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-varukt-inge-gappmaier-stadt-der-koerperlosen-202612191900@eve
+ nt-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261219T180000Z
+DTEND:20261219T190000Z
+SUMMARY:🎭 🎟 varukt - Inge Gappmaier - Stadt der Körperlosen
+LOCATION:Ljuba-Welitsch-Promenade 20\, 1030 Wien
+DESCRIPTION:Stadt der Köperlosen ist eine Tanzperformance. Auf der Bühne 
+ haben Inge Gappmaier und ihr Team eine abstrakte Stadt geschaffen.\n(Daten
+ : Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 14 €) 
+ – https://brut-wien.at/de\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/varukt-inge-gappmaier-stadt-der-koerperlosen
+URL:https://brut-wien.at/de
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-basma-jabr-amine-mesnaoui-202612191930@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261219T183000Z
+DTEND:20261219T203000Z
+SUMMARY:🎭 🎟 Basma Jabr & Amine Mesnaoui - Athar
+LOCATION:Theater Nestroyhof Hamakom\, Nestroyplatz 1\, 1020 Wien
+DESCRIPTION:Athar von Basma Jabr und Amine Mesnaoui ist in der arabischen u
+ nd andalusischen Musiktradition verwurzelt.\n(Daten: Stadt Wien\, CC BY 4.
+ 0)\nTickets/Anmeldung: Ticket nötig (ab 26 €) – https://www.hamakom.a
+ t/kontakt\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/b
+ asma-jabr-amine-mesnaoui
+URL:https://www.hamakom.at/kontakt
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-crovox-vienna-2026-femmina-202612191930@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261219T183000Z
+DTEND:20261219T200000Z
+SUMMARY:🎭 CroVox Vienna 2026 - FEMMINA: Adriatic Songs & Passion
+LOCATION:Ehrbar Saal\, Mühlgasse 30\, 1040 Wien
+DESCRIPTION:3 herausragende Sängerinnen verbinden kroatische Vokalmusik\, 
+ mediterrane Klangfarben und europäische Operntradition im Ehrbar Saal.\n(
+ Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv
+ .at/veranstaltungen/crovox-vienna-2026-femmina
+URL:https://www.wien.gv.at/veranstaltungen/crovox-vienna-2026-femmina
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-haensel-gretel-oper-waehring-202612201100@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T100000Z
+DTEND:20261220T121500Z
+SUMMARY:🎭 Hänsel und Gretel - Oper von Engelbert Humperdinck
+LOCATION:Theater Libelle\, Mitterberggasse 15\, 1180 Wien
+DESCRIPTION:Das Imaginäre Opernensemble (IOE) präsentiert die berühmte M
+ ärchenoper in einer lebendigen\, modernen Inszenierung.\n(Daten: Stadt Wi
+ en\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltu
+ ngen/haensel-gretel-oper-waehring
+URL:https://www.wien.gv.at/veranstaltungen/haensel-gretel-oper-waehring
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-novena-colombiana-kolumbianische-weihnachtsfeier-202612201400
+ @event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T130000Z
+DTEND:20261220T170000Z
+SUMMARY:🎭 Novena Colombiana - Kolumbianische Weihnachtsfeier
+LOCATION:Ritmo Tropical\, Hirschengasse 12-14\, 1060 Wien
+DESCRIPTION:Novena Colombiana - Navidad\, Música & Alegría im Café Cuban
+ o. Kolumbianische Weihnacht mit Live-Musik\, Eintritt frei.\n(Daten: Stadt
+  Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien – http
+ s://www.wien.gv.at/veranstaltungen/novena-colombiana-kolumbianische-weihna
+ chtsfeier
+URL:https://www.wien.gv.at/veranstaltungen/novena-colombiana-kolumbianische
+ -weihnachtsfeier
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-wiener-melange-cafe-kreuzberg-202612201400@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
+SUMMARY:🎭 Wiener Mélange im Café Kreuzberg
+LOCATION:Café Kreuzberg\, Neustiftgasse 103\, 1070 Wien
+DESCRIPTION:Erleben Sie\, wie die Wiener Musiktradition und Moderne aufeina
+ ndertreffen. Ein Nachmittag voll Nostalgie\, Lebensfreude und Leichtigkeit
+ .\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Sta
+ dt Wien – https://www.wien.gv.at/veranstaltungen/wiener-melange-cafe-kre
+ uzberg
+URL:https://www.wien.gv.at/veranstaltungen/wiener-melange-cafe-kreuzberg
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-jingle-bells-weihnachtszauber-202612201600@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:🎭 🎟 Jingle Bells & Weihnachtszauber
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Die schönsten Weihnachtslieder zwischen Tannenduft\, Poesie un
+ d weihnachtliche Stimmung erwartet das Publikum.\n(Daten: Stadt Wien\, CC 
+ BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 39 €)\nQuelle: Stadt Wien 
+ – https://www.wien.gv.at/veranstaltungen/jingle-bells-weihnachtszauber
+URL:https://www.wien.gv.at/veranstaltungen/jingle-bells-weihnachtszauber
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-crovox-vienna-baritunes-202612201630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T153000Z
+DTEND:20261220T170000Z
+SUMMARY:🎭 CroVox Vienna 2026 - BARITUNES Charming Voices & Christmas Son
+ gs
+LOCATION:Ehrbar Saal\, Mühlgasse 30\, 1040 Wien
+DESCRIPTION:Ein festlicher Konzertabend mit charismatischen Baritonstimmen\
+ , Opernarien\, beliebten Melodien und weihnachtlicher Musik voller Eleganz
+ .\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wie
+ n.gv.at/veranstaltungen/crovox-vienna-baritunes
+URL:https://www.wien.gv.at/veranstaltungen/crovox-vienna-baritunes
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-shakespeare-perfect-enough-subtexte-josefstadt-202612201700@e
+ vent-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:🎭 Shakespeare. Perfect Enough. Subtexte. Josefstadt
+LOCATION:Vienna English Theatre Bar\, Josefsgasse 14\, 1080 Wien
+DESCRIPTION:Die Performance besteht aus 4 Monologen und 2 Szenen\, jeweils 
+ einem Originaltext von Shakespeare und einem Subtext aus der Feder von Luk
+ as Johne. ﻿Kombiniert mit Liedern.\n(Daten: Stadt Wien\, CC BY 4.0)\nTic
+ kets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/vera
+ nstaltungen/shakespeare-perfect-enough-subtexte-josefstadt
+URL:https://www.wien.gv.at/veranstaltungen/shakespeare-perfect-enough-subte
+ xte-josefstadt
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-crovox-vienna-ladies-and-gentlemen-202612201930@event-kalende
+ r
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T183000Z
+DTEND:20261220T200000Z
+SUMMARY:🎭 CroVox Vienna 2026 - LADIES & GENTLEMEN - Grand Opera Gala
+LOCATION:Ehrbar Saal\, Mühlgasse 30\, 1040 Wien
+DESCRIPTION:Ein festlicher Opernabend mit internationalen Solist*innen\, be
+ rühmten Arien und Duetten von Mozart\, Verdi\, Rossini\, Wagner.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/ve
+ ranstaltungen/crovox-vienna-ladies-and-gentlemen
+URL:https://www.wien.gv.at/veranstaltungen/crovox-vienna-ladies-and-gentlem
+ en
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-viberqueen-die-kulturelle-totalerfrischung-202612201930@event
+ -kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261220T183000Z
+DTEND:20261220T195000Z
+SUMMARY:🎭 VIBERQUEEN presents: Die Kulturelle Totalerfrischung
+LOCATION:Theater DAS Margareten\, Margaretenstraße 166\, 1050 Wien
+DESCRIPTION:Magdalena Hahnkamper singt\, spricht\, performt Eigenkompositio
+ nen und Texte mit groovigen Drums\, Keys und Bassklarinette.\n(Daten: Stad
+ t Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranst
+ altungen/viberqueen-die-kulturelle-totalerfrischung
+URL:https://www.wien.gv.at/veranstaltungen/viberqueen-die-kulturelle-totale
+ rfrischung
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-narren-ist-das-nicht-witzig-sophie-kirsch-202612221930@event-
+ kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261222T183000Z
+DTEND:20261222T193000Z
+SUMMARY:🎭 Narren - Ist das nicht witzig? Sophie Kirsch
+LOCATION:Theater Nestroyhof Hamakom\, Nestroyplatz 1\, 1020 Wien
+DESCRIPTION:In der theatralen Performance "Narren" widmet sich Sophie Kirsc
+ h im Auftrag des Theater Nestroyhof Hamakom der Macht des Humors.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/ve
+ ranstaltungen/narren-ist-das-nicht-witzig-sophie-kirsch
+URL:https://www.wien.gv.at/veranstaltungen/narren-ist-das-nicht-witzig-soph
+ ie-kirsch
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-culture-beats-tachles-202612231900@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:🎭 Culture Beats
+LOCATION:Kulturcafé Tachles\, Karmeliterplatz 1\, 1020 Wien
+DESCRIPTION:Szenische Lesung mit Daniel Landau und Lukas Johne. Wie sehr pr
+ ägt die Kultur\, die uns als Heranwachsende umgibt unser späteres Leben?
+ \n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stad
+ t Wien – https://www.wien.gv.at/veranstaltungen/culture-beats-tachles
+URL:https://www.wien.gv.at/veranstaltungen/culture-beats-tachles
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-graetzel-jazz-interkultureller-jazzdialog-zwe-202612251930@ev
+ ent-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261225T183000Z
+DTEND:20261225T210000Z
+SUMMARY:🎭 Grätzel Jazz - Interkultureller Jazzdialog - Esad Halilovic Q
+ uartet
+LOCATION:Jazz Club ZWE\, Floßgasse 7\, 1020 Wien
+DESCRIPTION:Sängerin Bobana Djordjevic verbindet Balkan-Soul mit feinem Ja
+ zz\, virtuos begleitet von Elias Meiri\, Jovan Torbica und Esad Halilovic.
+ \n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stad
+ t Wien – https://www.wien.gv.at/veranstaltungen/graetzel-jazz-interkultu
+ reller-jazzdialog-zwe
+URL:https://www.wien.gv.at/veranstaltungen/graetzel-jazz-interkultureller-j
+ azzdialog-zwe
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-graetzel-jazz-1190-202612262000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:🎭 Grätzel Jazz - Interkultureller Jazzdialog in 1190
+LOCATION:Club El Tren\, Heiligenstädter Straße 70\, 1190 Wien
+DESCRIPTION:Grätzel Jazz im Club El Tren: Erlebt ein hochkarätiges Trio m
+ it Latin Jazz & Uruguay-Klängen\, gefolgt von einer offenen Jam-Session f
+ ür alle.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQue
+ lle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/graetzel-jazz-1
+ 190
+URL:https://www.wien.gv.at/veranstaltungen/graetzel-jazz-1190
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-krieau-grosser-preis-von-oesterreich-2026-202612271045@event-
+ kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261227T094500Z
+DTEND:20261227T160000Z
+SUMMARY:🎭 🎟 KRIEAU - Großer Preis von Österreich 2026
+LOCATION:Trabrennpark KRIEAU\, Krieau 245\, 1020 Wien
+DESCRIPTION:Ab 10.45 Uhr erwartet euch ein stimmungsvoller Großrenntag\, d
+ er hochklassigen Trabrennsport\, kulinarischen Genuss und geselliges Beisa
+ mmensein vereint.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Tic
+ ket nötig (ab 12 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/vera
+ nstaltungen/krieau-grosser-preis-von-oesterreich-2026
+URL:https://www.wien.gv.at/veranstaltungen/krieau-grosser-preis-von-oesterr
+ eich-2026
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-die-schoene-helena-202612271630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+SUMMARY:🎭 🎟 Die schöne Helena
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Auch die schöne Helena ist in die Jahre gekommen und es geht i
+ hr auf die Nerven\, dass man ihr immer die Schuld am trojanischen Krieg in
+  die Sandalen schiebt.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/die-schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/die-schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-rote-lippen-soll-man-kuessen-202612271630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261227T153000Z
+DTEND:20261227T173000Z
+SUMMARY:🎭 🎟 Rote Lippen soll man küssen - Eine nostalgische Schlager
+ revue
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Musical-Diva Kerstin Grotrian und ihr Piano Partner Frizz Fisch
+ er servieren Ihnen eine Schlager-Nostalgieshow\, die Sie mit vielen Ohrwü
+ rmern verwöhnen wird.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €) – https://www.theatercenterforum.com/\nQuell
+ e: Stadt Wien – https://www.wien.gv.at/veranstaltungen/rote-lippen-soll-
+ man-kuessen
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-schoene-helena-202612271630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261227T153000Z
+DTEND:20261227T163000Z
+SUMMARY:🎭 "Die schöne Helena" im Theater-Center-Forum
+LOCATION:Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Eine herrliche Komödie über die angeblich schönste Frau der 
+ Welt von Monika Schmatzberger﻿ im Theater Center Forum.\n(Daten: Stadt W
+ ien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstalt
+ ungen/schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-die-schoene-helena-202612292000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:🎭 🎟 Die schöne Helena
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Auch die schöne Helena ist in die Jahre gekommen und es geht i
+ hr auf die Nerven\, dass man ihr immer die Schuld am trojanischen Krieg in
+  die Sandalen schiebt.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/die-schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/die-schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-rote-lippen-soll-man-kuessen-202612292000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:🎭 🎟 Rote Lippen soll man küssen - Eine nostalgische Schlager
+ revue
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Musical-Diva Kerstin Grotrian und ihr Piano Partner Frizz Fisch
+ er servieren Ihnen eine Schlager-Nostalgieshow\, die Sie mit vielen Ohrwü
+ rmern verwöhnen wird.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €) – https://www.theatercenterforum.com/\nQuell
+ e: Stadt Wien – https://www.wien.gv.at/veranstaltungen/rote-lippen-soll-
+ man-kuessen
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-schoene-helena-202612292000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261229T190000Z
+DTEND:20261229T200000Z
+SUMMARY:🎭 "Die schöne Helena" im Theater-Center-Forum
+LOCATION:Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Eine herrliche Komödie über die angeblich schönste Frau der 
+ Welt von Monika Schmatzberger﻿ im Theater Center Forum.\n(Daten: Stadt W
+ ien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstalt
+ ungen/schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-die-schoene-helena-202612302000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261230T190000Z
+DTEND:20261230T210000Z
+SUMMARY:🎭 🎟 Die schöne Helena
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Auch die schöne Helena ist in die Jahre gekommen und es geht i
+ hr auf die Nerven\, dass man ihr immer die Schuld am trojanischen Krieg in
+  die Sandalen schiebt.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/die-schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/die-schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-rote-lippen-soll-man-kuessen-202612302000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261230T190000Z
+DTEND:20261230T210000Z
+SUMMARY:🎭 🎟 Rote Lippen soll man küssen - Eine nostalgische Schlager
+ revue
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Musical-Diva Kerstin Grotrian und ihr Piano Partner Frizz Fisch
+ er servieren Ihnen eine Schlager-Nostalgieshow\, die Sie mit vielen Ohrwü
+ rmern verwöhnen wird.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €) – https://www.theatercenterforum.com/\nQuell
+ e: Stadt Wien – https://www.wien.gv.at/veranstaltungen/rote-lippen-soll-
+ man-kuessen
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-schoene-helena-202612302000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261230T190000Z
+DTEND:20261230T200000Z
+SUMMARY:🎭 "Die schöne Helena" im Theater-Center-Forum
+LOCATION:Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Eine herrliche Komödie über die angeblich schönste Frau der 
+ Welt von Monika Schmatzberger﻿ im Theater Center Forum.\n(Daten: Stadt W
+ ien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstalt
+ ungen/schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-die-schoene-helena-202612311630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T153000Z
+DTEND:20261231T173000Z
+SUMMARY:🎭 🎟 Die schöne Helena
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Auch die schöne Helena ist in die Jahre gekommen und es geht i
+ hr auf die Nerven\, dass man ihr immer die Schuld am trojanischen Krieg in
+  die Sandalen schiebt.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/die-schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/die-schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-rote-lippen-soll-man-kuessen-202612311630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T153000Z
+DTEND:20261231T173000Z
+SUMMARY:🎭 🎟 Rote Lippen soll man küssen - Eine nostalgische Schlager
+ revue
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Musical-Diva Kerstin Grotrian und ihr Piano Partner Frizz Fisch
+ er servieren Ihnen eine Schlager-Nostalgieshow\, die Sie mit vielen Ohrwü
+ rmern verwöhnen wird.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €) – https://www.theatercenterforum.com/\nQuell
+ e: Stadt Wien – https://www.wien.gv.at/veranstaltungen/rote-lippen-soll-
+ man-kuessen
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-schoene-helena-202612311630@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T153000Z
+DTEND:20261231T163000Z
+SUMMARY:🎭 "Die schöne Helena" im Theater-Center-Forum
+LOCATION:Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Eine herrliche Komödie über die angeblich schönste Frau der 
+ Welt von Monika Schmatzberger﻿ im Theater Center Forum.\n(Daten: Stadt W
+ ien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstalt
+ ungen/schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-shakespeare-perfect-enough-subtexte-grand-cafe-202612311900@e
+ vent-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T180000Z
+DTEND:20261231T200000Z
+SUMMARY:🎭 Shakespeare. Perfect Enough. Subtexte.
+LOCATION:Grand Café\, Lustkandlgasse 4\, 1090 Wien
+DESCRIPTION:Die Performance besteht aus 4 Monologen und 2 Szenen\, jeweils 
+ einem Originaltext von Shakespeare und einem Subtext aus der Feder von Luk
+ as Johne. ﻿Kombiniert mit Liedern.\n(Daten: Stadt Wien\, CC BY 4.0)\nTic
+ kets/Anmeldung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/vera
+ nstaltungen/shakespeare-perfect-enough-subtexte-grand-cafe
+URL:https://www.wien.gv.at/veranstaltungen/shakespeare-perfect-enough-subte
+ xte-grand-cafe
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-silvester-schifffahrt-ms-admiral-tegetthoff-202612311900@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:🍴 🎟 Silvester Schifffahrt - MS Admiral Tegetthoff
+LOCATION:Schiff MS Admiral Tegetthoff\, Handelskai 265\, 1020 Wien
+DESCRIPTION:Ein Jahreswechsel\, den Sie nie vergessen werden. Genießen Sie
+  ein exklusives Silvesterbuffet und mitreißende Live-Musik von unserer S
+ ängerin Caroline Kreutzberger.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/
+ Anmeldung: Ticket nötig (ab 275 €)\nQuelle: Stadt Wien – https://www.
+ wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-admiral-tegetthoff
+URL:https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-admiral
+ -tegetthoff
+CATEGORIES:Kulinarik
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-silvester-schifffahrt-ms-austria-202612311900@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:🍴 🎟 Silvester Schifffahrt - MS Austria
+LOCATION:Schiff MS Austria\, Handelskai 265\, 1020 Wien
+DESCRIPTION:Feiern Sie eine besondere Silvesternacht auf dem Wasser. Wir ve
+ rwöhnen Sie mit einem reichhaltigen Buffet\, und unsere Live-Sänger sorg
+ en für die passende Stimmung.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/A
+ nmeldung: Ticket nötig (ab 275 €)\nQuelle: Stadt Wien – https://www.w
+ ien.gv.at/veranstaltungen/silvester-schifffahrt-ms-austria
+URL:https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-austria
+CATEGORIES:Kulinarik
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-silvester-schifffahrt-ms-durnstein-202612311900@event-kalende
+ r
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:🍴 🎟 Silvester Schifffahrt - MS Dürnstein
+LOCATION:Schiff MS Dürnstein\, Handelskai 265\, 1020 Wien
+DESCRIPTION:Happy new year an Bord der MS Dürnstein. Genießen Sie eine er
+ stklassige Silvesterfahrt durch das nächtliche Wien.\n(Daten: Stadt Wien\
+ , CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 275 €)\nQuelle: Stadt
+  Wien – https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-
+ durnstein
+URL:https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-durnste
+ in
+CATEGORIES:Kulinarik
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-silvester-schifffahrt-ms-kaiserin-elisabeth-202612311900@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:🍴 🎟 Silvester Schifffahrt - MS Kaiserin Elisabeth
+LOCATION:Schiff MS Kaiserin Elisabeth\, Handelskai 265\, 1020 Wien
+DESCRIPTION:Erleben Sie eine unvergessliche Silvesternacht auf der Donau. W
+ ir verwöhnen Sie mit einem reichhaltigen Silvesterbuffet und stimmungsvol
+ ler Live-Musik von unserer Sängerin Nastja Isabella.\n(Daten: Stadt Wien\
+ , CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 275 €)\nQuelle: Stadt
+  Wien – https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-
+ kaiserin-elisabeth
+URL:https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-kaiseri
+ n-elisabeth
+CATEGORIES:Kulinarik
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-awsm-nye-skyline-edition-silvester-202612312000@event-kalende
+ r
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T190000Z
+DTEND:20261231T200000Z
+SUMMARY:🎭 AWSM. NYE SKYLINE EDITION
+LOCATION:Oktogon am Himmel\, Himmelstraße 125\, 1190 Wien
+DESCRIPTION:Erlebe eine Silvesterparty mit Afro House\, Melodic House und S
+ kyline-Blick. Tanze auf 2 Floors ins neue Jahr und feiere den Jahreswechse
+ l mit treibenden Beats.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wi
+ en – https://www.wien.gv.at/veranstaltungen/awsm-nye-skyline-edition-sil
+ vester
+URL:https://www.wien.gv.at/veranstaltungen/awsm-nye-skyline-edition-silvest
+ er
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-die-schoene-helena-202612312000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:🎭 🎟 Die schöne Helena
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Auch die schöne Helena ist in die Jahre gekommen und es geht i
+ hr auf die Nerven\, dass man ihr immer die Schuld am trojanischen Krieg in
+  die Sandalen schiebt.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €)\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/die-schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/die-schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-rote-lippen-soll-man-kuessen-202612312000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:🎭 🎟 Rote Lippen soll man küssen - Eine nostalgische Schlager
+ revue
+LOCATION:Theater-Center-Forum\, Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Musical-Diva Kerstin Grotrian und ihr Piano Partner Frizz Fisch
+ er servieren Ihnen eine Schlager-Nostalgieshow\, die Sie mit vielen Ohrwü
+ rmern verwöhnen wird.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 31 €) – https://www.theatercenterforum.com/\nQuell
+ e: Stadt Wien – https://www.wien.gv.at/veranstaltungen/rote-lippen-soll-
+ man-kuessen
+URL:https://www.theatercenterforum.com/
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-schoene-helena-202612312000@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T190000Z
+DTEND:20261231T200000Z
+SUMMARY:🎭 "Die schöne Helena" im Theater-Center-Forum
+LOCATION:Porzellangasse 50\, 1090 Wien
+DESCRIPTION:Eine herrliche Komödie über die angeblich schönste Frau der 
+ Welt von Monika Schmatzberger﻿ im Theater Center Forum.\n(Daten: Stadt W
+ ien\, CC BY 4.0)\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstalt
+ ungen/schoene-helena
+URL:https://www.wien.gv.at/veranstaltungen/schoene-helena
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-zirkus-neujahr-wuk-202612312300@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20261231T220000Z
+DTEND:20261231T230000Z
+SUMMARY:🎭 ZIRKUS NEUJAHR - Silvesterparty
+LOCATION:WUK\, Währinger Strasse 59\, 1090 Wien
+DESCRIPTION:Das Jahr ist fast vorbei. Zeit\, es richtig krachen zu lassen. 
+ Wir feiern Silvester: Techno\, DJs\, Electro House\, Live Acts und Perform
+ ances.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien – https://ww
+ w.wien.gv.at/veranstaltungen/zirkus-neujahr-wuk
+URL:https://www.wien.gv.at/veranstaltungen/zirkus-neujahr-wuk
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-neujahrskonzert-ehrbar-saal-202701011600@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270101T150000Z
+DTEND:20270101T170000Z
+SUMMARY:🎭 🎟 Neujahrskonzert im Ehrbar Saal
+LOCATION:Ehrbar Saal\, Mühlgasse 30\, 1040 Wien
+DESCRIPTION:Ein schwungvolles Neujahrskonzert im prachtvollen Ehrbar Saal m
+ it Musik von Komponistinnen und Komponisten. Es spielt die Ehrphilharmonie
+  unter Andrea Götsch.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung
+ : Ticket nötig (ab 65 €)\nQuelle: Stadt Wien – https://www.wien.gv.at
+ /veranstaltungen/neujahrskonzert-ehrbar-saal
+URL:https://www.wien.gv.at/veranstaltungen/neujahrskonzert-ehrbar-saal
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-neujahrskonzert-des-tonkuenstler-orchesters-202701031930@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270103T183000Z
+DTEND:20270103T193000Z
+SUMMARY:🎭 Neujahrskonzert des Tonkünstler-Orchesters
+LOCATION:Musikverein Wien\, Musikvereinsplatz 1\, 1010 Wien
+DESCRIPTION:Was wäre der Jahreswechsel ohne passende Musik? Das Tonkünstl
+ er-Orchester bietet sein Neujahrskonzert im Musikverein Wien auch 2027 wie
+ der an vier Tagen an.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien
+  – https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstl
+ er-orchesters
+URL:https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstler
+ -orchesters
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-suedamerikanisches-neujahrskonzert-202701041900@event-kalende
+ r
+DTSTAMP:20261215T083641Z
+DTSTART:20270104T180000Z
+DTEND:20270104T190000Z
+SUMMARY:🎭 🎟 Südamerikanisches Neujahrskonzert
+LOCATION:HANS-Y Skybar\, Kelsenstraße 5\, 1030 Wien
+DESCRIPTION:Das renommierte Barockensemble Bach Consort Wien lädt zu einem
+  außergewöhnlichen Neujahrskonzert über den Dächern Wiens.\n(Daten: St
+ adt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 20 €) – ht
+ tps://www.bachconsort.com/events/2027/1/4/vidala-neujahrskonzert-wien\nQue
+ lle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/suedamerikanisc
+ hes-neujahrskonzert
+URL:https://www.bachconsort.com/events/2027/1/4/vidala-neujahrskonzert-wien
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-neujahrskonzert-des-tonkuenstler-orchesters-202701041930@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270104T183000Z
+DTEND:20270104T193000Z
+SUMMARY:🎭 Neujahrskonzert des Tonkünstler-Orchesters
+LOCATION:Musikverein Wien\, Musikvereinsplatz 1\, 1010 Wien
+DESCRIPTION:Was wäre der Jahreswechsel ohne passende Musik? Das Tonkünstl
+ er-Orchester bietet sein Neujahrskonzert im Musikverein Wien auch 2027 wie
+ der an vier Tagen an.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien
+  – https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstl
+ er-orchesters
+URL:https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstler
+ -orchesters
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-neujahrskonzert-des-tonkuenstler-orchesters-202701051930@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270105T183000Z
+DTEND:20270105T193000Z
+SUMMARY:🎭 Neujahrskonzert des Tonkünstler-Orchesters
+LOCATION:Musikverein Wien\, Musikvereinsplatz 1\, 1010 Wien
+DESCRIPTION:Was wäre der Jahreswechsel ohne passende Musik? Das Tonkünstl
+ er-Orchester bietet sein Neujahrskonzert im Musikverein Wien auch 2027 wie
+ der an vier Tagen an.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien
+  – https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstl
+ er-orchesters
+URL:https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstler
+ -orchesters
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-ave-maria-arienkonzert-202701062045@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270106T194500Z
+DTEND:20270106T203000Z
+SUMMARY:🎭 Ave-Maria Arienkonzert
+LOCATION:Peterskirche\, Petersplatz 6\, 1010 Wien
+DESCRIPTION:Konzert für Sopran / Tenor und Orgel. Dargeboten werden Ave Ma
+ ria Arien aus verschiedenen Jahrhunderten für Solo und Duett Singstimmen 
+ mit Orgelbegleitung. Umrahmt wird das Konzert von Violinstücken.\n(Daten:
+  Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Gratis\nQuelle: Stadt Wien 
+ – https://www.wien.gv.at/veranstaltungen/ave-maria-arienkonzert
+URL:https://www.wien.gv.at/veranstaltungen/ave-maria-arienkonzert
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-neujahrskonzert-des-tonkuenstler-orchesters-202701071930@even
+ t-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270107T183000Z
+DTEND:20270107T193000Z
+SUMMARY:🎭 Neujahrskonzert des Tonkünstler-Orchesters
+LOCATION:Musikverein Wien\, Musikvereinsplatz 1\, 1010 Wien
+DESCRIPTION:Was wäre der Jahreswechsel ohne passende Musik? Das Tonkünstl
+ er-Orchester bietet sein Neujahrskonzert im Musikverein Wien auch 2027 wie
+ der an vier Tagen an.\n(Daten: Stadt Wien\, CC BY 4.0)\nQuelle: Stadt Wien
+  – https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstl
+ er-orchesters
+URL:https://www.wien.gv.at/veranstaltungen/neujahrskonzert-des-tonkuenstler
+ -orchesters
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-drink-and-draw-202701081800@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270108T170000Z
+DTEND:20270108T190000Z
+SUMMARY:🎭 🎟 Drink & Draw - Kleidung bemalen
+LOCATION:Frau Klotz - und der Kreislauf der Dinge\, Rechte Wienzeile 103\, 
+ 1050 Wien
+DESCRIPTION:Gemeinsam mit einer Künstlerin bemalt ihr Kleidung\, Taschen\,
+  Käppis und mehr - ganz ohne Vorkenntnisse.\n(Daten: Stadt Wien\, CC BY 4
+ .0)\nTickets/Anmeldung: Ticket nötig (ab 20 €)\nQuelle: Stadt Wien – 
+ https://www.wien.gv.at/veranstaltungen/drink-and-draw
+URL:https://www.wien.gv.at/veranstaltungen/drink-and-draw
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-der-liebestrank-ein-immersives-opernerlebnis-202701081900@eve
+ nt-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270108T180000Z
+DTEND:20270108T210000Z
+SUMMARY:🎭 🎟 Der Liebestrank - ein immersives Opernerlebnis
+LOCATION:NordbahnSaal in der HausWirtschaft Wien\, Bruno-Marek-Allee 5\, 10
+ 20 Wien
+DESCRIPTION:Entdecke Oper von einer ganz neuen Seite: Werde Teil des Gesche
+ hens und erlebe Gaetano Donizettis "L´elisir d´amore" hautnah!\n(Daten: 
+ Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 15 €)\nQue
+ lle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/der-liebestrank
+ -ein-immersives-opernerlebnis
+URL:https://www.wien.gv.at/veranstaltungen/der-liebestrank-ein-immersives-o
+ pernerlebnis
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-philharmonisches-streichquartett-berlin-202701081930@event-ka
+ lender
+DTSTAMP:20261215T083641Z
+DTSTART:20270108T183000Z
+DTEND:20270108T203000Z
+SUMMARY:🎭 🎟 Philharmonisches Streichquartett Berlin
+LOCATION:Musikverein Wien\, Musikvereinsplatz 1\, 1010 Wien
+DESCRIPTION:Das 2018 gegründete Philharmonische Streichquartett Berlin ver
+ bindet die große Klangtradition mit der Freiheit und Intensität kammermu
+ sikalischen Dialogs.\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: 
+ Ticket nötig (ab 30 €)\nQuelle: Stadt Wien – https://www.wien.gv.at/v
+ eranstaltungen/philharmonisches-streichquartett-berlin
+URL:https://www.wien.gv.at/veranstaltungen/philharmonisches-streichquartett
+ -berlin
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-give-away-fest-202701101400@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270110T130000Z
+DTEND:20270110T170000Z
+SUMMARY:🎭 Give-away Fest
+LOCATION:Artyard\, Bandgasse 8\, 1070 Wien
+DESCRIPTION:Schenken und Begegnen-auf gleicher Augenhöhe. Weihnachtsgesche
+ nke-weiterschenken. Anmeldungen bitte bis 8. Jänner. Eigene Hausschuhe mi
+ tbringen ist vorteilhaft!\n(Daten: Stadt Wien\, CC BY 4.0)\nTickets/Anmeld
+ ung: Gratis\nQuelle: Stadt Wien – https://www.wien.gv.at/veranstaltungen
+ /give-away-fest
+URL:https://www.wien.gv.at/veranstaltungen/give-away-fest
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-yoga-und-klaviermusik-202701101730@event-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270110T163000Z
+DTEND:20270110T190000Z
+SUMMARY:🎭 🎟 Yoga und Klaviermusik
+LOCATION:Am Heumarkt 17/5\, 1030 Wien
+DESCRIPTION:Yoga meets Piano: Sanfte Bewegung & live Klaviermusik\; ein gan
+ z besonderes Erlebnis für alle Sinne mit Kerzenlicht.\n(Daten: Stadt Wien
+ \, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 99 €)\nQuelle: Stadt
+  Wien – https://www.wien.gv.at/veranstaltungen/yoga-und-klaviermusik
+URL:https://www.wien.gv.at/veranstaltungen/yoga-und-klaviermusik
+CATEGORIES:Kultur
+END:VEVENT
+BEGIN:VEVENT
+UID:stadtwien-der-liebestrank-ein-immersives-opernerlebnis-202701101900@eve
+ nt-kalender
+DTSTAMP:20261215T083641Z
+DTSTART:20270110T180000Z
+DTEND:20270110T210000Z
+SUMMARY:🎭 🎟 Der Liebestrank - ein immersives Opernerlebnis
+LOCATION:NordbahnSaal in der HausWirtschaft Wien\, Bruno-Marek-Allee 5\, 10
+ 20 Wien
+DESCRIPTION:Entdecke Oper von einer ganz neuen Seite: Werde Teil des Gesche
+ hens und erlebe Gaetano Donizettis "L´elisir d´amore" hautnah!\n(Daten: 
+ Stadt Wien\, CC BY 4.0)\nTickets/Anmeldung: Ticket nötig (ab 15 €)\nQue
+ lle: Stadt Wien – https://www.wien.gv.at/veranstaltungen/der-liebestrank
+ -ein-immersives-opernerlebnis
+URL:https://www.wien.gv.at/veranstaltungen/der-liebestrank-ein-immersives-o
+ pernerlebnis
+CATEGORIES:Kultur
+END:VEVENT
 END:VCALENDAR

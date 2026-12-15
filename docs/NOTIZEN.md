@@ -10,6 +10,7 @@
 | wienXtra Kinder | https://wienxtra.at/kinder/veranstaltungen/ | Kinder |
 | Nachbarschaftszentren | https://nachbarschaftszentren.at/angebote/search-result?layout=table | Kinder |
 | Die Stadtspionin (Wochentipp) | https://www.diestadtspionin.at/tipps/tipps.php | Erwachsene: Kultur oder Kulinarik |
+| Stadt Wien (seit 15.12.2026) | https://www.wien.gv.at/veranstaltungen | Kultur & Freizeit, Kulinarik |
 | Gabel & Glas | https://www.gabelundglas.com/ausgaben | Kulinarik (noch offen, siehe unten) |
 
 ## Entscheidungen
@@ -19,8 +20,12 @@
 - Wöchentliche E-Mail mit neuen Events, Events mit Ticket oder Anmeldung hervorgehoben, jeweils mit Link.
 - Babymamas: Wöchentlich wiederkehrende Kurse (gleicher Titel in 3 oder mehr Wochen) werden weggelassen, sonst wird der Kalender unübersichtlich.
 - Falter: Ganztägige Dauerangebote (z.B. Museumsöffnungszeiten, 6 Stunden oder länger) werden weggelassen.
+- 15.12.2026: Stadt Wien als Quelle für Erwachsene aufgenommen (offene Daten, Lizenz CC BY 4.0, Quellenangabe steht bei jedem Event). Kinder-, Familien-, Fach- und Online-Veranstaltungen werden weggelassen. Läuft etwas an vielen Tagen, gibt es nur einen Eintrag „läuft bis …“.
+- Falstaff sperrt automatische Zugriffe und wird nicht ausgelesen.
 
 ## Offen
+- Für Kulinarik gibt es erst wenige Termine, weitere Quellen gesucht.
+- Falter untersagt KI-Programmen in seiner robots.txt das Auslesen. Prüfen, ob die bestehende Falter-Quelle bleiben soll.
 - Gabel & Glas zeigt ganze Ausgaben nur angemeldeten Lesern. Wie die Termine von dort reinkommen, ist noch zu klären.
 
 ## Kalender-Adressen für Outlook (abonnieren)
