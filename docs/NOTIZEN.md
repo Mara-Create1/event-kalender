@@ -22,6 +22,7 @@
 - Falter: Ganztägige Dauerangebote (z.B. Museumsöffnungszeiten, 6 Stunden oder länger) werden weggelassen.
 - 15.12.2026: Stadt Wien als Quelle für Erwachsene aufgenommen (offene Daten, Lizenz CC BY 4.0, Quellenangabe steht bei jedem Event). Kinder-, Familien-, Fach- und Online-Veranstaltungen werden weggelassen. Läuft etwas an vielen Tagen, gibt es nur einen Eintrag „läuft bis …“.
 - Falstaff sperrt automatische Zugriffe und wird nicht ausgelesen.
+- 16.12.2026: Events aus Eltern-Gruppen trägt Claude von Hand in den Kinder-Kalender ein, wenn Mara sie als Text oder Screenshot schickt (etwa einmal pro Woche). Nur öffentliche Veranstaltungen, keine privaten Treffen, Namen oder Nummern, weil der Kalender öffentlich ist.
 
 ## Offen
 - Für Kulinarik gibt es erst wenige Termine, weitere Quellen gesucht.
