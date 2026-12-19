@@ -10,3 +10,6 @@
 
 ## 15.12.2026
 - Neue Quelle Stadt Wien: 96 Termine für den Kalender Kulinarik, Kultur & Freizeit.
+
+## 19.12.2026
+- „Zoom Ozean“ aus dem Kinder-Kalender entfernt und dauerhaft ausgeblendet.

@@ -30,6 +30,8 @@ KALENDER = {
 }
 # Im gemeinsamen Erwachsenen-Kalender zeigt ein Zeichen vor dem Titel die Art
 TITEL_ZEICHEN = {"Kulinarik": "🍴 ", "Kultur": "🎭 "}
+# Events mit diesen Titeln kommen nie in den Kalender (auf Wunsch ausgeblendet)
+AUSGESCHLOSSEN = {"Zoom Ozean"}
 
 BASIS = Path(__file__).resolve().parent.parent
 ERGEBNISSE = BASIS / "ergebnisse"
@@ -647,6 +649,8 @@ def main():
             print(f"FEHLER {quelle.__name__}: {e}", file=sys.stderr)
             continue
         for ev in gefunden:
+            if ev.titel in AUSGESCHLOSSEN:
+                continue
             eintrag = asdict(ev)
             if ev.uid in stand:
                 eintrag["erstmals_gesehen"] = stand[ev.uid].get("erstmals_gesehen", heute)
@@ -656,7 +660,7 @@ def main():
             stand[ev.uid] = eintrag
 
     grenze = (datetime.now() - timedelta(days=TAGE_BEHALTEN)).isoformat()
-    stand = {k: v for k, v in stand.items() if v["start"] >= grenze}
+    stand = {k: v for k, v in stand.items() if v["start"] >= grenze and v["titel"] not in AUSGESCHLOSSEN}
     if os.environ.get("ALLE_ALS_NEU") == "true":  # Komplett-Übersicht auf Wunsch
         neue = [v for v in stand.values() if v["start"][:10] >= date.today().isoformat()]
 
