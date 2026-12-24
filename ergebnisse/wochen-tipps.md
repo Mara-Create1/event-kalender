@@ -19,7 +19,7 @@ Woche ab 24.12.2026
 - Do 31.12. 19:00 · [Silvester Schifffahrt - MS Kaiserin Elisabeth](https://www.wien.gv.at/veranstaltungen/silvester-schifffahrt-ms-kaiserin-elisabeth) · Schiff MS Kaiserin Elisabeth, Handelskai 265, 1020 Wien · Ticket nötig (ab 275 €)
 - Fr 01.01. 16:00 · [Neujahrskonzert im Ehrbar Saal](https://www.wien.gv.at/veranstaltungen/neujahrskonzert-ehrbar-saal) · Ehrbar Saal, Mühlgasse 30, 1040 Wien · Ticket nötig (ab 65 €)
 - Mo 04.01. 19:00 · [Südamerikanisches Neujahrskonzert](https://www.bachconsort.com/events/2027/1/4/vidala-neujahrskonzert-wien) · HANS-Y Skybar, Kelsenstraße 5, 1030 Wien · Ticket nötig (ab 20 €)
-- Do 07.01. 15:00 · 👶 🔁 [Babypause: Elisabeth von Samsonow](https://wienxtra.at/kinder/event/8451/) · Heidi Horten Collection, 1010 · Anmeldung nötig
+- Do 07.01. 15:00 · 👶 [Babypause: Elisabeth von Samsonow](https://wienxtra.at/kinder/event/8451/) · Heidi Horten Collection, 1010 · Anmeldung nötig
 - Fr 08.01. 18:00 · [Drink & Draw - Kleidung bemalen](https://www.wien.gv.at/veranstaltungen/drink-and-draw) · Frau Klotz - und der Kreislauf der Dinge, Rechte Wienzeile 103, 1050 Wien · Ticket nötig (ab 20 €)
 - Fr 08.01. 19:00 · 🔁 [Der Liebestrank - ein immersives Opernerlebnis](https://www.wien.gv.at/veranstaltungen/der-liebestrank-ein-immersives-opernerlebnis) · NordbahnSaal in der HausWirtschaft Wien, Bruno-Marek-Allee 5, 1020 Wien · Ticket nötig (ab 15 €)
 - Fr 08.01. 19:30 · [Philharmonisches Streichquartett Berlin](https://www.wien.gv.at/veranstaltungen/philharmonisches-streichquartett-berlin) · Musikverein Wien, Musikvereinsplatz 1, 1010 Wien · Ticket nötig (ab 30 €)

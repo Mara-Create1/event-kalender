@@ -569,6 +569,8 @@ def altersangabe(e):
 def passt(e):
     if e["titel"] in AUSGESCHLOSSEN:
         return False
+    if re.search(r"ausgebucht", f"{e['ticket']} {e['titel']}", re.I):
+        return False
     if e["kategorie"] == "Kinder":
         if not e["ganztags"] and e["start"][11:16] >= KINDER_SPAETESTENS:
             return False

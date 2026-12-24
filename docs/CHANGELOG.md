@@ -1,6 +1,7 @@
 # Changelog
 
 ## 24.12.2026
+- Ausgebuchte Events entfernt.
 - Kinder-Kalender nur noch mit Events ausdrücklich für 0 bis 2 Jahre (Events ohne Altersangabe entfernt).
 - Kinder-Events ab 18 Uhr entfernt (32 Events), Altersangabe bei Kinder-Events ergänzt.
 - Kalender-Lauf auf Montag kurz nach Mitternacht verlegt, Wochen-Tipps kommen als Todoist-Aufgabe.
