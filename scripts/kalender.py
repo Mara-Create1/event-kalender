@@ -652,15 +652,75 @@ def md(s):
     return (s or "").replace("|", "/").replace("\n", " ")
 
 
-def uebersicht_schreiben(neue):
-    if not neue:
+BABY_RE = re.compile(r"baby|babys|krabbel|kleinkind|eltern-kind|mama|0\s*[-–]\s*\d", re.I)
+TOP_ANZAHL = 10
+TICKET_ANZAHL = 30
+
+
+def fuer_babys(e):
+    if e["kategorie"] != "Kinder":
+        return False
+    alter = mindestalter_monate(e)
+    return (alter is not None and alter <= MAX_MINDESTALTER_MONATE) or bool(BABY_RE.search(e["titel"]))
+
+
+def je_titel_einmal(events):
+    gesehen, ergebnis = set(), []
+    for e in events:
+        schluessel = e["titel"].strip().lower()
+        if schluessel not in gesehen:
+            gesehen.add(schluessel)
+            ergebnis.append(e)
+    return ergebnis
+
+
+def top_der_woche(stand, wiederholt):
+    heute = date.today().isoformat()
+    bis = (date.today() + timedelta(days=7)).isoformat()
+    woche = sorted((e for e in stand.values() if heute <= e["start"][:10] < bis), key=lambda x: x["start"])
+
+    def rang(e):
+        wochenende = datetime.fromisoformat(e["start"]).weekday() >= 5
+        return (not fuer_babys(e), ist_wiederkehrend(e, wiederholt), not wochenende, e["start"])
+
+    return sorted(je_titel_einmal(sorted(woche, key=rang))[:TOP_ANZAHL], key=lambda x: x["start"])
+
+
+def tickets_spaeter(stand):
+    ab = (date.today() + timedelta(days=7)).isoformat()
+    liste = sorted((e for e in stand.values() if e["start"][:10] >= ab and "nötig" in e["ticket"]), key=lambda x: x["start"])
+    return je_titel_einmal(liste)[:TICKET_ANZAHL]
+
+
+def tabelle(events, wiederholt):
+    zeilen = ["| Wann | Event | Wo | Kategorie | Hinweis |", "|---|---|---|---|---|"]
+    for e in events:
+        zeichen = ("🔁 " if ist_wiederkehrend(e, wiederholt) else "") + ("👶 " if fuer_babys(e) else "")
+        hinweis = f"[{md(e['ticket'])}]({e['ticket_link']})" if e["ticket_link"] else md(e["ticket"])
+        zeilen.append(f"| {datum_lesbar(e)} | {zeichen}[{md(e['titel'])}]({e['link']}) | {md(e['ort'])} | {e['kategorie']} | {hinweis} |")
+    return zeilen + [""]
+
+
+def uebersicht_schreiben(neue, stand):
+    wiederholt = wiederkehrend(stand.values())
+    teile = [f"Bezirke {', '.join(map(str, BEZIRKE))}. 👶 = für Babys und Kleinkinder, 🔁 = an mehreren Tagen.\n"]
+    top = top_der_woche(stand, wiederholt)
+    if top:
+        teile.append(f"## ⭐ Die {len(top)} besten Events der kommenden Woche\n")
+        teile += tabelle(top, wiederholt)
+    tickets = tickets_spaeter(stand)
+    if tickets:
+        teile.append("## 🎟 Später, aber jetzt schon Ticket besorgen\n")
+        teile += tabelle(tickets, wiederholt)
+    if not top and not tickets and not neue:
         NEU_DATEI.unlink(missing_ok=True)
         return
     neue = sorted(neue, key=lambda x: x["start"])
-    teile = [f"**{len(neue)} neue Events** im Kalender (Bezirke {', '.join(map(str, BEZIRKE))}).\n"]
+    if neue:
+        teile.append(f"## Alle {len(neue)} neuen Events\n")
     mit_ticket = [e for e in neue if "nötig" in e["ticket"]]
     if mit_ticket:
-        teile.append("## 🎟 Ticket oder Anmeldung nötig\n")
+        teile.append("### 🎟 Ticket oder Anmeldung nötig\n")
         teile.append("| Wann | Event | Wo | Kategorie | Buchen |\n|---|---|---|---|---|")
         for e in mit_ticket:
             teile.append(f"| {datum_lesbar(e)} | [{md(e['titel'])}]({e['link']}) | {md(e['ort'])} | {e['kategorie']} | [{md(e['ticket'])}]({e['ticket_link'] or e['link']}) |")
@@ -669,7 +729,7 @@ def uebersicht_schreiben(neue):
         liste = [e for e in neue if e["kategorie"] == kategorie and e not in mit_ticket]
         if not liste:
             continue
-        teile.append(f"## {kategorie}\n")
+        teile.append(f"### {kategorie}\n")
         teile.append("| Wann | Event | Wo | Hinweis |\n|---|---|---|---|")
         for e in liste:
             hinweis = f"[{md(e['ticket'])}]({e['ticket_link']})" if e["ticket_link"] else md(e["ticket"])
@@ -712,7 +772,7 @@ def main():
 
     STAND.write_text(json.dumps(stand, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     kalender_schreiben(stand)
-    uebersicht_schreiben(neue)
+    uebersicht_schreiben(neue, stand)
     print(f"Gesamt: {len(stand)} Events, neu: {len(neue)}")
     if fehler:
         print("Fehler bei: " + "; ".join(fehler), file=sys.stderr)

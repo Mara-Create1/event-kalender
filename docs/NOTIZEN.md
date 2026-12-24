@@ -25,6 +25,7 @@
 - 19.12.2026: Einzelne Events lassen sich per Titel dauerhaft ausblenden (Liste `AUSGESCHLOSSEN` in `scripts/kalender.py`). Bisher: „Zoom Ozean“ (tägliches Dauerangebot im Zoom Kindermuseum).
 - 24.12.2026: Kinder-Kalender nur für 0 bis 2 Jahre. Steht ein Mindestalter über 2 Jahren dabei (z.B. „ab 4 Jahren“, „3–6 Jahre“), fällt das Event weg. Events ohne Altersangabe bleiben vorerst drin (Mara: „Lass sie im Moment drinnen.“).
 - 24.12.2026: Wiederkehrende Events bekommen 🔁 vor dem Titel (gleicher Titel an mindestens zwei verschiedenen Tagen im Kalender).
+- 24.12.2026: Wochen-Übersicht beginnt mit den 10 besten Events der kommenden 7 Tage (zuerst für Babys/0–2 Jahre, dann einmalige vor wiederkehrenden, dann Wochenende) und einer Liste späterer Events mit Ticket (bis zu 30). Danach wie bisher alle neuen Events.
 - 16.12.2026: Events aus Eltern-Gruppen trägt Claude von Hand in den Kinder-Kalender ein, wenn Mara sie als Text oder Screenshot schickt (etwa einmal pro Woche). Nur öffentliche Veranstaltungen, keine privaten Treffen, Namen oder Nummern, weil der Kalender öffentlich ist.
 
 ## Offen
