@@ -32,6 +32,15 @@ KALENDER = {
 TITEL_ZEICHEN = {"Kulinarik": "🍴 ", "Kultur": "🎭 "}
 # Events mit diesen Titeln kommen nie in den Kalender (auf Wunsch ausgeblendet)
 AUSGESCHLOSSEN = {"Zoom Ozean"}
+# Kinder-Events nur für 0 bis 2 Jahre: Steht ein Mindestalter über 2 Jahren dabei, fällt das Event weg.
+# Events ohne Altersangabe bleiben drin.
+MAX_MINDESTALTER_MONATE = 24
+ALTER_RE = re.compile(
+    r"(?:\bab\s*(?P<ab>\d{1,2}(?:[,.]5)?)\s*(?P<abe>Monat|Jahr|J\b))"
+    r"|(?:\b(?P<von>\d{1,2}(?:[,.]5)?)\s*(?:-|–|bis)\s*\d{1,2}(?:[,.]5)?\s*(?P<vone>Monat|Jahr|J\b))"
+    r"|(?:(?<![\d+])\b(?P<plus>\d{1,2})\s?\+(?![\d+]))",
+    re.I,
+)
 
 BASIS = Path(__file__).resolve().parent.parent
 ERGEBNISSE = BASIS / "ergebnisse"
@@ -530,6 +539,25 @@ def stadtwien_event(d, url):
 QUELLEN = [buechereien, falter, babymamas, wienxtra, nachbarschaftszentren, stadtspionin, stadtwien]
 
 
+def mindestalter_monate(e):
+    """Kleinstes genanntes Mindestalter in Monaten, oder None ohne Altersangabe."""
+    werte = []
+    for m in ALTER_RE.finditer(f"{e['titel']} {e['beschreibung']}"):
+        zahl, einheit = (m["ab"], m["abe"]) if m["ab"] else (m["von"], m["vone"]) if m["von"] else (m["plus"], "Jahr")
+        zahl = float(zahl.replace(",", "."))
+        werte.append(zahl if einheit.lower().startswith("monat") else zahl * 12)
+    return min(werte) if werte else None
+
+
+def passt(e):
+    if e["titel"] in AUSGESCHLOSSEN:
+        return False
+    if e["kategorie"] == "Kinder":
+        alter = mindestalter_monate(e)
+        return alter is None or alter <= MAX_MINDESTALTER_MONATE
+    return True
+
+
 # ---------- Kalender schreiben ----------
 def ics_text(s):
     return (s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\r", "").replace("\n", "\\n")
@@ -649,9 +677,9 @@ def main():
             print(f"FEHLER {quelle.__name__}: {e}", file=sys.stderr)
             continue
         for ev in gefunden:
-            if ev.titel in AUSGESCHLOSSEN:
-                continue
             eintrag = asdict(ev)
+            if not passt(eintrag):
+                continue
             if ev.uid in stand:
                 eintrag["erstmals_gesehen"] = stand[ev.uid].get("erstmals_gesehen", heute)
             else:
@@ -660,7 +688,7 @@ def main():
             stand[ev.uid] = eintrag
 
     grenze = (datetime.now() - timedelta(days=TAGE_BEHALTEN)).isoformat()
-    stand = {k: v for k, v in stand.items() if v["start"] >= grenze and v["titel"] not in AUSGESCHLOSSEN}
+    stand = {k: v for k, v in stand.items() if v["start"] >= grenze and passt(v)}
     if os.environ.get("ALLE_ALS_NEU") == "true":  # Komplett-Übersicht auf Wunsch
         neue = [v for v in stand.values() if v["start"][:10] >= date.today().isoformat()]
 

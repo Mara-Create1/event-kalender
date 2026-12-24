@@ -1,5 +1,8 @@
 # Changelog
 
+## 24.12.2026
+- Kinder-Kalender zeigt nur noch Events für 0 bis 2 Jahre (181 Events mit höherem Mindestalter entfernt). Events ohne Altersangabe bleiben.
+
 ## 14.12.2026
 - Projekt angelegt.
 - Auslese-Skript für Büchereien Wien, Falter, Babymamas, wienXtra, Nachbarschaftszentren und Stadtspionin gebaut.
