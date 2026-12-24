@@ -1,6 +1,7 @@
 # Changelog
 
 ## 24.12.2026
+- Wiederkehrende Events mit 🔁 im Titel markiert.
 - Kinder-Kalender zeigt nur noch Events für 0 bis 2 Jahre (181 Events mit höherem Mindestalter entfernt). Events ohne Altersangabe bleiben.
 
 ## 14.12.2026

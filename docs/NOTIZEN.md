@@ -24,6 +24,7 @@
 - Falstaff sperrt automatische Zugriffe und wird nicht ausgelesen.
 - 19.12.2026: Einzelne Events lassen sich per Titel dauerhaft ausblenden (Liste `AUSGESCHLOSSEN` in `scripts/kalender.py`). Bisher: „Zoom Ozean“ (tägliches Dauerangebot im Zoom Kindermuseum).
 - 24.12.2026: Kinder-Kalender nur für 0 bis 2 Jahre. Steht ein Mindestalter über 2 Jahren dabei (z.B. „ab 4 Jahren“, „3–6 Jahre“), fällt das Event weg. Events ohne Altersangabe bleiben vorerst drin (Mara: „Lass sie im Moment drinnen.“).
+- 24.12.2026: Wiederkehrende Events bekommen 🔁 vor dem Titel (gleicher Titel an mindestens zwei verschiedenen Tagen im Kalender).
 - 16.12.2026: Events aus Eltern-Gruppen trägt Claude von Hand in den Kinder-Kalender ein, wenn Mara sie als Text oder Screenshot schickt (etwa einmal pro Woche). Nur öffentliche Veranstaltungen, keine privaten Treffen, Namen oder Nummern, weil der Kalender öffentlich ist.
 
 ## Offen
@@ -38,4 +39,4 @@
 ## Wöchentliche E-Mail
 - Läuft über GitHub: Jeden Montag legt der automatische Lauf ein „Issue“ (eine Nachricht im Repo) mit allen neuen Events an. GitHub schickt dazu eine E-Mail an die Adresse aus den GitHub-Benachrichtigungseinstellungen.
 - Komplett-Übersicht auf Knopfdruck: GitHub → Repo event-kalender → Actions → „Kalender aktualisieren“ → „Run workflow“ → Häkchen bei „Übersicht mit ALLEN kommenden Events“.
-- Events mit 🎟 im Titel brauchen Ticket oder Anmeldung.
+- Events mit 🎟 im Titel brauchen Ticket oder Anmeldung, 🔁 heißt: findet an mehreren Tagen statt.

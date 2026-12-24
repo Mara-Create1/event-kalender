@@ -582,9 +582,26 @@ def utc(iso_zeit):
     return datetime.fromisoformat(iso_zeit).replace(tzinfo=WIEN).astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
 
-def vevent(e):
+def wiederkehrend(events):
+    """Titel, die an mindestens zwei verschiedenen Tagen vorkommen."""
+    tage = {}
+    for e in events:
+        tage.setdefault((e["kategorie"], e["titel"].strip().lower()), set()).add(e["start"][:10])
+    return {k for k, v in tage.items() if len(v) >= 2}
+
+
+def ist_wiederkehrend(e, wiederholt):
+    return (e["kategorie"], e["titel"].strip().lower()) in wiederholt
+
+
+def vevent(e, wiederholt=frozenset()):
     jetzt = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    titel = TITEL_ZEICHEN.get(e["kategorie"], "") + ("🎟 " if "nötig" in e["ticket"] else "") + e["titel"]
+    titel = (
+        TITEL_ZEICHEN.get(e["kategorie"], "")
+        + ("🔁 " if ist_wiederkehrend(e, wiederholt) else "")
+        + ("🎟 " if "nötig" in e["ticket"] else "")
+        + e["titel"]
+    )
     beschreibung = [e["beschreibung"]] if e["beschreibung"] else []
     if e["ticket"]:
         beschreibung.append(f"Tickets/Anmeldung: {e['ticket']}" + (f" – {e['ticket_link']}" if e["ticket_link"] else ""))
@@ -610,6 +627,7 @@ def vevent(e):
 
 
 def kalender_schreiben(events):
+    wiederholt = wiederkehrend(events.values())
     for datei, (name, kategorien) in KALENDER.items():
         zeilen = [
             "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Event Kalender//DE", "CALSCALE:GREGORIAN",
@@ -618,7 +636,7 @@ def kalender_schreiben(events):
         ]
         for e in sorted(events.values(), key=lambda x: x["start"]):
             if e["kategorie"] in kategorien:
-                zeilen += vevent(e)
+                zeilen += vevent(e, wiederholt)
         zeilen.append("END:VCALENDAR")
         (ERGEBNISSE / datei).write_text("\r\n".join(falten(z) for z in zeilen) + "\r\n", encoding="utf-8", newline="")
 
