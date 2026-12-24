@@ -2,12 +2,12 @@ Woche ab 24.12.2026
 👶 = für Babys und Kleinkinder, 🔁 = an mehreren Tagen
 
 **⭐ Die besten Events der kommenden Woche**
-- Do 24.12. 10:00 · 👶 [Warten aufs Christkind](https://wienxtra.at/kinder/event/9123/) · Heeresgeschichtliches Museum, 1030 · Gratis / ohne Anmeldung
+- Do 24.12. 10:00 · 👶 [Warten aufs Christkind](https://wienxtra.at/kinder/event/9123/) · Alter: ab 1 Jahr · Heeresgeschichtliches Museum, 1030 · Gratis / ohne Anmeldung
 - Do 24.12. 10:00 · [Quiz-Reise durch die Zeit. Auf den Spuren von zehn bewegten Lebensgeschichten](https://www.falter.at/event/1004273/quiz-reise-durch-die-zeit-auf-den-spuren-von-zehn-bewegten-lebensgeschichten) · Haus der Geschichte Österreich
 - Do 24.12. 10:00 · [Winterfahrtage](https://www.falter.at/event/1101797/winterfahrtage) · Vereinslokal Modellbauverein
 - Do 24.12. 10:00 · [Gernot Kranner: Der gestiefelte Kater](https://www.falter.at/event/959260/gernot-kranner-der-gestiefelte-kater) · Haus der Musik - Das Klangmuseum
 - Do 24.12. 11:00 · [Weihnachts-Kids Was in Betlehem geschah](https://www.falter.at/event/1033199/weihnachts-kids-was-in-betlehem-geschah) · Theatermuseum
-- Fr 25.12. 19:30 · [Grätzel Jazz - Interkultureller Jazzdialog - Esad Halilovic Quartet](https://www.wien.gv.at/veranstaltungen/graetzel-jazz-interkultureller-jazzdialog-zwe) · Jazz Club ZWE, Floßgasse 7, 1020 Wien · Gratis
+- Sa 26.12. 16:00 · [Gullivers Reisen](https://www.falter.at/event/1059524/gullivers-reisen) · Burgtheater
 - Sa 26.12. 20:00 · [Grätzel Jazz - Interkultureller Jazzdialog in 1190](https://www.wien.gv.at/veranstaltungen/graetzel-jazz-1190) · Club El Tren, Heiligenstädter Straße 70, 1190 Wien · Gratis
 - So 27.12. 10:00 · [Familiensonntag](https://www.falter.at/event/1101663/familiensonntag) · Hofmobiliendepot. Möbelmuseum Wien
 - So 27.12. 10:45 · [KRIEAU - Großer Preis von Österreich 2026](https://www.wien.gv.at/veranstaltungen/krieau-grosser-preis-von-oesterreich-2026) · Trabrennpark KRIEAU, Krieau 245, 1020 Wien · Ticket nötig (ab 12 €)
@@ -30,8 +30,8 @@ Woche ab 24.12.2026
 - Fr 08.01. 19:00 · 🔁 [Der Liebestrank - ein immersives Opernerlebnis](https://www.wien.gv.at/veranstaltungen/der-liebestrank-ein-immersives-opernerlebnis) · NordbahnSaal in der HausWirtschaft Wien, Bruno-Marek-Allee 5, 1020 Wien · Ticket nötig (ab 15 €)
 - Fr 08.01. 19:30 · [Philharmonisches Streichquartett Berlin](https://www.wien.gv.at/veranstaltungen/philharmonisches-streichquartett-berlin) · Musikverein Wien, Musikvereinsplatz 1, 1010 Wien · Ticket nötig (ab 30 €)
 - So 10.01. 17:30 · [Yoga und Klaviermusik](https://www.wien.gv.at/veranstaltungen/yoga-und-klaviermusik) · Am Heumarkt 17/5, 1030 Wien · Ticket nötig (ab 99 €)
-- Di 12.01. 16:00 · 👶 [Kasperl und der verschwundene Schneemann](https://wienxtra.at/kinder/event/9265/) · Wiener Hilfswerk - Nachbarschaftszentrum 7, 1070 · Anmeldung nötig
+- Di 12.01. 16:00 · 👶 [Kasperl und der verschwundene Schneemann](https://wienxtra.at/kinder/event/9265/) · Alter: ab 2 Jahren · Wiener Hilfswerk - Nachbarschaftszentrum 7, 1070 · Anmeldung nötig
 - Do 14.01. 15:00 · 🔁 [Kirangolini mit Maria Niemeyer](https://ticket.wien.gv.at/M13STB/ctgrv/) · Hauptbücherei am Gürtel, 1070 Wien · Anmeldung nötig
-- Sa 16.01. 10:00 · 👶 [Krabbelatelier](https://wienxtra.at/kinder/event/9376/) · Künstlerhaus Vereinigung, 1010 · Anmeldung nötig
+- Sa 16.01. 10:00 · 👶 [Krabbelatelier](https://wienxtra.at/kinder/event/9376/) · Alter: ab 1 Jahr · Künstlerhaus Vereinigung, 1010 · Anmeldung nötig
 
 Alle Events: Outlook-Kalender „Kinder Events“ und „Kulinarik, Kultur & Freizeit“

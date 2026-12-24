@@ -35,9 +35,10 @@ AUSGESCHLOSSEN = {"Zoom Ozean"}
 # Kinder-Events nur für 0 bis 2 Jahre: Steht ein Mindestalter über 2 Jahren dabei, fällt das Event weg.
 # Events ohne Altersangabe bleiben drin.
 MAX_MINDESTALTER_MONATE = 24
+KINDER_SPAETESTENS = "18:00"  # Kinder-Events, die um diese Zeit oder später beginnen, fallen weg
 ALTER_RE = re.compile(
     r"(?:\bab\s*(?P<ab>\d{1,2}(?:[,.]5)?)\s*(?P<abe>Monat|Jahr|J\b))"
-    r"|(?:\b(?P<von>\d{1,2}(?:[,.]5)?)\s*(?:-|–|bis)\s*\d{1,2}(?:[,.]5)?\s*(?P<vone>Monat|Jahr|J\b))"
+    r"|(?:\b(?P<von>\d{1,2}(?:[,.]5)?)\s*(?:-|–|bis)\s*(?P<bis>\d{1,2}(?:[,.]5)?)\s*(?P<vone>Monat|Jahr|J\b))"
     r"|(?:(?<![\d+])\b(?P<plus>\d{1,2})\s?\+(?![\d+]))",
     re.I,
 )
@@ -550,10 +551,28 @@ def mindestalter_monate(e):
     return min(werte) if werte else None
 
 
+def altersangabe(e):
+    """Lesbare Altersangabe zum Event, z.B. „ab 2 Jahren“ oder „0–3 Jahre“, sonst leer."""
+    angaben = []
+    for m in ALTER_RE.finditer(f"{e['titel']} {e['beschreibung']}"):
+        if m["ab"]:
+            einheit = "Monat" if m["abe"].lower().startswith("monat") else "Jahr"
+            text = f"ab {m['ab']} {einheit}" + ("" if m["ab"] == "1" else "en")
+        elif m["von"]:
+            text = f"{m['von']}–{m['bis']} {'Monate' if m['vone'].lower().startswith('monat') else 'Jahre'}"
+        else:
+            text = f"ab {m['plus']} Jahr" + ("" if m["plus"] == "1" else "en")
+        if text not in angaben:
+            angaben.append(text)
+    return ", ".join(angaben[:2])
+
+
 def passt(e):
     if e["titel"] in AUSGESCHLOSSEN:
         return False
     if e["kategorie"] == "Kinder":
+        if not e["ganztags"] and e["start"][11:16] >= KINDER_SPAETESTENS:
+            return False
         alter = mindestalter_monate(e)
         return alter is None or alter <= MAX_MINDESTALTER_MONATE
     return True
@@ -603,6 +622,9 @@ def vevent(e, wiederholt=frozenset()):
         + ("🎟 " if "nötig" in e["ticket"] else "")
         + e["titel"]
     )
+    alter = altersangabe(e) if e["kategorie"] == "Kinder" and not ALTER_RE.search(e["titel"]) else ""
+    if alter:
+        titel += f" ({alter})"
     beschreibung = [e["beschreibung"]] if e["beschreibung"] else []
     if e["ticket"]:
         beschreibung.append(f"Tickets/Anmeldung: {e['ticket']}" + (f" – {e['ticket_link']}" if e["ticket_link"] else ""))
@@ -698,6 +720,8 @@ def tabelle(events, wiederholt):
     for e in events:
         zeichen = ("🔁 " if ist_wiederkehrend(e, wiederholt) else "") + ("👶 " if fuer_babys(e) else "")
         hinweis = f"[{md(e['ticket'])}]({e['ticket_link']})" if e["ticket_link"] else md(e["ticket"])
+        if e["kategorie"] == "Kinder" and altersangabe(e):
+            hinweis = f"Alter: {altersangabe(e)}" + (f" · {hinweis}" if hinweis else "")
         zeilen.append(f"| {datum_lesbar(e)} | {zeichen}[{md(e['titel'])}]({e['link']}) | {md(e['ort'])} | {e['kategorie']} | {hinweis} |")
     return zeilen + [""]
 
@@ -706,7 +730,8 @@ def liste(events, wiederholt):
     zeilen = []
     for e in events:
         zeichen = ("👶 " if fuer_babys(e) else "") + ("🔁 " if ist_wiederkehrend(e, wiederholt) else "")
-        teile = [datum_lesbar(e), f"{zeichen}[{md(e['titel'])}]({e['ticket_link'] or e['link']})", md(e["ort"]), md(e["ticket"])]
+        alter = f"Alter: {altersangabe(e)}" if e["kategorie"] == "Kinder" and altersangabe(e) else ""
+        teile = [datum_lesbar(e), f"{zeichen}[{md(e['titel'])}]({e['ticket_link'] or e['link']})", alter, md(e["ort"]), md(e["ticket"])]
         zeilen.append("- " + " · ".join(t for t in teile if t))
     return zeilen
 
