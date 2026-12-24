@@ -1,6 +1,7 @@
 # Changelog
 
 ## 24.12.2026
+- Kalender-Lauf auf Montag kurz nach Mitternacht verlegt, Wochen-Tipps kommen als Todoist-Aufgabe.
 - Wochen-Übersicht: Top 10 der kommenden Woche und spätere Events mit Ticket.
 - Wiederkehrende Events mit 🔁 im Titel markiert.
 - Kinder-Kalender zeigt nur noch Events für 0 bis 2 Jahre (181 Events mit höherem Mindestalter entfernt). Events ohne Altersangabe bleiben.

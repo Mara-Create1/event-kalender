@@ -2,7 +2,7 @@ name: Kalender aktualisieren
 
 on:
   schedule:
-    - cron: "0 5 * * 1" # jeden Montag um 6 Uhr Wiener Zeit (Winterzeit)
+    - cron: "5 23 * * 0" # Montag kurz nach Mitternacht Wiener Zeit (Sommerzeit: 1 Uhr)
   workflow_dispatch:
     inputs:
       alle_als_neu:

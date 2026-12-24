@@ -46,6 +46,7 @@ BASIS = Path(__file__).resolve().parent.parent
 ERGEBNISSE = BASIS / "ergebnisse"
 STAND = ERGEBNISSE / "events.json"
 NEU_DATEI = ERGEBNISSE / "neu-diese-woche.md"
+TIPPS_DATEI = ERGEBNISSE / "wochen-tipps.md"  # kurze Fassung für Todoist
 
 UA = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -652,7 +653,7 @@ def md(s):
     return (s or "").replace("|", "/").replace("\n", " ")
 
 
-BABY_RE = re.compile(r"baby|babys|krabbel|kleinkind|eltern-kind|mama|0\s*[-–]\s*\d", re.I)
+BABY_RE = re.compile(r"baby|babys|krabbel|kleinkind|eltern-kind|mama|(?<![\d.])0\s*[-–]\s*\d", re.I)
 TOP_ANZAHL = 10
 TICKET_ANZAHL = 30
 
@@ -701,7 +702,26 @@ def tabelle(events, wiederholt):
     return zeilen + [""]
 
 
+def liste(events, wiederholt):
+    zeilen = []
+    for e in events:
+        zeichen = ("👶 " if fuer_babys(e) else "") + ("🔁 " if ist_wiederkehrend(e, wiederholt) else "")
+        teile = [datum_lesbar(e), f"{zeichen}[{md(e['titel'])}]({e['ticket_link'] or e['link']})", md(e["ort"]), md(e["ticket"])]
+        zeilen.append("- " + " · ".join(t for t in teile if t))
+    return zeilen
+
+
+def tipps_schreiben(stand):
+    wiederholt = wiederkehrend(stand.values())
+    teile = [f"Woche ab {date.today():%d.%m.%Y}", "👶 = für Babys und Kleinkinder, 🔁 = an mehreren Tagen", ""]
+    teile += [f"**⭐ Die besten Events der kommenden Woche**", *liste(top_der_woche(stand, wiederholt), wiederholt), ""]
+    teile += ["**🎟 Später, aber jetzt schon Ticket besorgen**", *liste(tickets_spaeter(stand), wiederholt), ""]
+    teile.append("Alle Events: Outlook-Kalender „Kinder Events“ und „Kulinarik, Kultur & Freizeit“")
+    TIPPS_DATEI.write_text("\n".join(teile), encoding="utf-8")
+
+
 def uebersicht_schreiben(neue, stand):
+    tipps_schreiben(stand)
     wiederholt = wiederkehrend(stand.values())
     teile = [f"Bezirke {', '.join(map(str, BEZIRKE))}. 👶 = für Babys und Kleinkinder, 🔁 = an mehreren Tagen.\n"]
     top = top_der_woche(stand, wiederholt)

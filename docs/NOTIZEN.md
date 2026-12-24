@@ -37,7 +37,9 @@
 - Kinder: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-kinder.ics
 - Kulinarik, Kultur & Freizeit: https://mara-create1.github.io/event-kalender/ergebnisse/kalender-erwachsene.ics
 
-## Wöchentliche E-Mail
-- Läuft über GitHub: Jeden Montag legt der automatische Lauf ein „Issue“ (eine Nachricht im Repo) mit allen neuen Events an. GitHub schickt dazu eine E-Mail an die Adresse aus den GitHub-Benachrichtigungseinstellungen.
+## Wöchentliche Übersicht
+- Seit 24.12.2026: Der automatische Lauf auf GitHub startet Montag kurz nach Mitternacht (Wiener Zeit). Er schreibt `ergebnisse/wochen-tipps.md` (Top 10 der Woche und spätere Ticket-Events).
+- Kurz danach (Montag 1 Uhr) legt eine geplante Claude-Aufgabe auf Maras Laptop („event-kalender-wochentipps“) daraus eine Todoist-Aufgabe für den Tag an. Ist der Laptop aus, läuft sie beim nächsten Start nach.
+- Zusätzlich legt GitHub wie bisher ein „Issue“ mit allen neuen Events an (kam bei Mara aber nicht als E-Mail an).
 - Komplett-Übersicht auf Knopfdruck: GitHub → Repo event-kalender → Actions → „Kalender aktualisieren“ → „Run workflow“ → Häkchen bei „Übersicht mit ALLEN kommenden Events“.
-- Events mit 🎟 im Titel brauchen Ticket oder Anmeldung, 🔁 heißt: findet an mehreren Tagen statt.
+- Events mit 🎟 im Titel brauchen Ticket oder Anmeldung, 🔁 heißt: findet an mehreren Tagen statt, 👶 (nur in der Übersicht): für Babys und Kleinkinder.
