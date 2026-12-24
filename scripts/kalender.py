@@ -32,8 +32,7 @@ KALENDER = {
 TITEL_ZEICHEN = {"Kulinarik": "🍴 ", "Kultur": "🎭 "}
 # Events mit diesen Titeln kommen nie in den Kalender (auf Wunsch ausgeblendet)
 AUSGESCHLOSSEN = {"Zoom Ozean"}
-# Kinder-Events nur für 0 bis 2 Jahre: Steht ein Mindestalter über 2 Jahren dabei, fällt das Event weg.
-# Events ohne Altersangabe bleiben drin.
+# Kinder-Events nur, wenn sie ausdrücklich für 0 bis 2 Jahre sind (Alter bis 2 Jahre oder z.B. „Baby“ im Titel)
 MAX_MINDESTALTER_MONATE = 24
 KINDER_SPAETESTENS = "18:00"  # Kinder-Events, die um diese Zeit oder später beginnen, fallen weg
 ALTER_RE = re.compile(
@@ -573,8 +572,7 @@ def passt(e):
     if e["kategorie"] == "Kinder":
         if not e["ganztags"] and e["start"][11:16] >= KINDER_SPAETESTENS:
             return False
-        alter = mindestalter_monate(e)
-        return alter is None or alter <= MAX_MINDESTALTER_MONATE
+        return fuer_babys(e)  # nur Events, die ausdrücklich für Babys oder bis 2 Jahre sind
     return True
 
 
